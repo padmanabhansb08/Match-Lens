@@ -95,7 +95,9 @@ class Preference(Base):
     user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
     category: Mapped[str] = mapped_column(String(40))  # location, remote, role, industry, ...
     value: Mapped[str] = mapped_column(String(200))
-    kind: Mapped[str] = mapped_column(String(16), default="soft")  # hard|soft|negative|conditional
+    kind: Mapped[str] = mapped_column(String(16), default="prefer")  # require|prefer|avoid|exclude|exception
+    conditions: Mapped[dict] = mapped_column(JSONB, default=dict)  # `when` clause: all must hold
+    version: Mapped[int] = mapped_column(Integer, default=1)
     scope: Mapped[str | None] = mapped_column(String(200))  # e.g. "role=ai"
     priority: Mapped[int] = mapped_column(Integer, default=2)
     confidence: Mapped[float] = mapped_column(Float, default=1.0)
@@ -106,7 +108,7 @@ class Preference(Base):
     created_at: Mapped[datetime] = ts_col()
     updated_at: Mapped[datetime] = ts_col(onupdate=utcnow)
     __table_args__ = (
-        CheckConstraint("kind in ('hard','soft','negative','conditional')", name="kind_valid"),
+        CheckConstraint("kind in ('require','prefer','avoid','exclude','exception')", name="kind_valid"),
         CheckConstraint("confidence between 0 and 1", name="confidence_range"),
     )
 
@@ -118,8 +120,12 @@ class PreferenceVersion(Base):
         ForeignKey("preferences.id", ondelete="CASCADE"), index=True)
     previous_version_id: Mapped[int | None] = mapped_column(
         ForeignKey("preference_versions.id", ondelete="SET NULL"))
-    snapshot: Mapped[dict] = mapped_column(JSONB)
+    snapshot: Mapped[dict] = mapped_column(JSONB)          # state AFTER this change
+    before: Mapped[dict | None] = mapped_column(JSONB)     # state BEFORE (None = row was created)
+    change_set_id: Mapped[str | None] = mapped_column(String(36), index=True)
+    op: Mapped[str | None] = mapped_column(String(24))
     change_reason: Mapped[str | None] = mapped_column(Text)
+    undone_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     created_at: Mapped[datetime] = ts_col()
 
 
