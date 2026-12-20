@@ -14,8 +14,9 @@ from datetime import UTC, datetime
 from sqlalchemy import func, select, text
 from sqlalchemy.orm import Session
 
+from app.llm.base import ResilientProvider
 from app.memory import model as M
-from app.memory.extractor import parse
+from app.memory.llm_extractor import parse_statement
 from app.models.tables import AuditEvent, Preference, PreferenceVersion
 
 
@@ -34,6 +35,9 @@ class StatementResult:
     conflicts: list[M.Conflict] = field(default_factory=list)
     noops: list[str] = field(default_factory=list)
     unparsed: list[str] = field(default_factory=list)
+    pending_confirmation: list[tuple[str, dict]] = field(default_factory=list)   # LLM-proposed hard changes
+    rejected_llm: list[dict] = field(default_factory=list)
+    llm_used_for: list[str] = field(default_factory=list)
 
 
 def _row_to_pref(r: Preference) -> M.Pref:
@@ -91,16 +95,19 @@ class MemoryStore:
                                              change_set_id=cs, op=ch.op, change_reason=ch.reason))
 
     def apply_statement(self, user_id: int, statement: str, now: datetime | None = None,
-                        expected_head: int | None = None) -> StatementResult:
+                        expected_head: int | None = None,
+                        provider: ResilientProvider | None = None) -> StatementResult:
         now = now or datetime.now(UTC)
         self._lock(user_id)
         if expected_head is not None and self.head(user_id) != expected_head:
             raise StaleHead(f"memory changed (head {self.head(user_id)} != {expected_head})")
-        parsed = parse(statement, now)
-        res = StatementResult(change_set_id=None, unparsed=list(parsed.unparsed))
+        parsed = parse_statement(statement, now, provider)   # provider=None -> deterministic rules only
+        res = StatementResult(change_set_id=None, unparsed=list(parsed.unparsed),
+                              pending_confirmation=list(parsed.pending), rejected_llm=list(parsed.rejected),
+                              llm_used_for=list(parsed.llm_used_for))
         cs = str(uuid.uuid4())
         wrote = False
-        for clause, intent in parsed.intents:
+        for clause, intent in parsed.apply_now:
             out = M.apply(self.load(user_id), intent, clause, now)
             if out.conflict:
                 res.conflicts.append(out.conflict)
@@ -111,6 +118,24 @@ class MemoryStore:
                 wrote = True
                 res.applied.extend(f"{c.op}: {c.reason}" for c in out.changes)
         res.change_set_id = cs if wrote else None
+        return res
+
+    def confirm_pending(self, user_id: int, clause: str, intent: dict, now: datetime | None = None) -> StatementResult:
+        """Apply an LLM-proposed intent that the USER explicitly confirmed. The intent dict is re-validated
+        by `intent_from_dict` and still goes through the reducer (conflicts etc. still apply)."""
+        now = now or datetime.now(UTC)
+        self._lock(user_id)
+        res = StatementResult(change_set_id=None)
+        out = M.apply(self.load(user_id), M.intent_from_dict(intent), clause, now)
+        if out.conflict:
+            res.conflicts.append(out.conflict)
+        elif out.noop:
+            res.noops.append(out.noop)
+        else:
+            cs = str(uuid.uuid4())
+            self._persist(user_id, out.changes, cs, clause)
+            res.change_set_id = cs
+            res.applied.extend(f"{c.op}: {c.reason}" for c in out.changes)
         return res
 
     def undo_last(self, user_id: int) -> str | None:
