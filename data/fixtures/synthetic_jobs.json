@@ -1,0 +1,3368 @@
+{
+ "synthetic": true,
+ "seed": 20261220,
+ "jobs": [
+  {
+   "external_id": "syn-0000",
+   "company": "Tern Robotics",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nTern Robotics is hiring a AI Engineering Intern.\nThis is a fully remote role.\nStipend of $2,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.tern.example/jobs/0",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0001",
+   "company": "Fernleaf Technologies",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nFernleaf Technologies is hiring a Backend Engineering Intern.\nThis is a hybrid role with three days in the office.\nThis is a 2-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Bengaluru, India",
+   "source_url": "https://careers.fernleaf.example/jobs/1",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0002",
+   "company": "Harbor Analytics Pvt Ltd",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nHarbor Analytics Pvt Ltd is hiring a Frontend Engineering Intern.\nThis is an on-site role in our office.\nStipend of ₹45,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Remote",
+   "source_url": "https://careers.harbor.example/jobs/2",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0003",
+   "company": "Ironwood Data",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nIronwood Data is hiring a Mobile Developer Intern.\nGraduating batches 2027 to 2030 are welcome.\nThis is a hybrid role with three days in the office.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\n1 years of experience is expected.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Chennai, India",
+   "source_url": "https://careers.ironwood.example/jobs/3",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": 1.0,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0004",
+   "company": "Bluepeak Software",
+   "title": "Data Science Intern",
+   "description": "About the role\nBluepeak Software is hiring a Data Science Intern.\nOpen to all graduation years.\nThis is a fully remote role.\nStipend of $2,000 per month.\nThis is a 3-month internship.\n1 years of experience is expected.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Pune, India",
+   "source_url": "https://careers.bluepeak.example/jobs/4",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": 1.0,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0005",
+   "company": "Saltmarsh AI",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a Software Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a hybrid role with three days in the office.\nThis is a 2-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Remote",
+   "source_url": "https://careers.saltmarsh.example/jobs/5",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "hybrid",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0006",
+   "company": "Harbor Analytics Pvt Ltd",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nHarbor Analytics Pvt Ltd is hiring a AI Engineering Intern.\nOpen to all graduation years.\nThis is an on-site role in our office.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Remote",
+   "source_url": "https://careers.harbor.example/jobs/6",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0007",
+   "company": "Saltmarsh AI",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a Backend Engineering Intern.\nStipend of ₹45,000 per month.\nThis is a 3-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "London, United Kingdom",
+   "source_url": "https://careers.saltmarsh.example/jobs/7",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0008",
+   "company": "Fernleaf Technologies",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nFernleaf Technologies is hiring a Frontend Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is a hybrid role with three days in the office.\nStipend of ₹45,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Pune, India",
+   "source_url": "https://careers.fernleaf.example/jobs/8",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0009",
+   "company": "Harbor Analytics Pvt Ltd",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nHarbor Analytics Pvt Ltd is hiring a Mobile Developer Intern.\nOpen to students graduating in 2028 or 2029.\nStipend of ₹45,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Remote",
+   "source_url": "https://careers.harbor.example/jobs/9",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0010",
+   "company": "Cobalt Works",
+   "title": "Data Science Intern",
+   "description": "About the role\nCobalt Works is hiring a Data Science Intern.\nGraduating batches 2027 to 2030 are welcome.\nThis is an on-site role in our office.\nStipend of $2,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Remote",
+   "source_url": "https://careers.cobalt.example/jobs/10",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0011",
+   "company": "Orbit Forge",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nOrbit Forge is hiring a Software Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a 3-month internship.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Bengaluru, India",
+   "source_url": "https://careers.orbit.example/jobs/11",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0012",
+   "company": "Saltmarsh AI",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a AI Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is a fully remote role.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Remote",
+   "source_url": "https://careers.saltmarsh.example/jobs/12",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0013",
+   "company": "Ironwood Data",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nIronwood Data is hiring a Backend Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is a hybrid role with three days in the office.\nStipend of $2,000 per month.\nThis is a 2-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Remote",
+   "source_url": "https://careers.ironwood.example/jobs/13",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "hybrid",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0014",
+   "company": "Lumen Systems",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nLumen Systems is hiring a Frontend Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is a fully remote role.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Berlin, Germany",
+   "source_url": "https://careers.lumen.example/jobs/14",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0015",
+   "company": "Lumen Systems",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nLumen Systems is hiring a Mobile Developer Intern.\nThis is a fully remote role.\nThis is a 3-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Remote",
+   "source_url": "https://careers.lumen.example/jobs/15",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0016",
+   "company": "Cobalt Works",
+   "title": "Data Science Intern",
+   "description": "About the role\nCobalt Works is hiring a Data Science Intern.\nOpen to all graduation years.\nThis is a hybrid role with three days in the office.\nThis is a 2-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.cobalt.example/jobs/16",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0017",
+   "company": "Ironwood Data",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nIronwood Data is hiring a Software Engineering Intern.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.ironwood.example/jobs/17",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0018",
+   "company": "Tern Robotics",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nTern Robotics is hiring a AI Engineering Intern.\nGraduating batches 2027 to 2030 are welcome.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.tern.example/jobs/18",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0019",
+   "company": "Fernleaf Technologies",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nFernleaf Technologies is hiring a Backend Engineering Intern.\nThis is a hybrid role with three days in the office.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\n2 years of experience is expected.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Bengaluru, India",
+   "source_url": "https://careers.fernleaf.example/jobs/19",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": 2.0,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0020",
+   "company": "Lumen Systems",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nLumen Systems is hiring a Frontend Engineering Intern.\nGraduating batches 2027 to 2030 are welcome.\nThis is a fully remote role.\nStipend of ₹30,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Bengaluru, India",
+   "source_url": "https://careers.lumen.example/jobs/20",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0021",
+   "company": "Pixelmint Ltd",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nPixelmint Ltd is hiring a Mobile Developer Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a fully remote role.\nStipend of $2,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Bengaluru, India",
+   "source_url": "https://careers.pixelmint.example/jobs/21",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0022",
+   "company": "Orbit Forge",
+   "title": "Data Science Intern",
+   "description": "About the role\nOrbit Forge is hiring a Data Science Intern.\nOpen to students graduating in 2028 or 2029.\nThis is a fully remote role.\nThis is a 6-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.orbit.example/jobs/22",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "remote",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0023",
+   "company": "Tern Robotics",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nTern Robotics is hiring a Software Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a fully remote role.\nStipend of ₹45,000 per month.\nThis is a 2-month internship.\n1 years of experience is expected.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.tern.example/jobs/23",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": 1.0,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0024",
+   "company": "Tern Robotics",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nTern Robotics is hiring a AI Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a fully remote role.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Remote",
+   "source_url": "https://careers.tern.example/jobs/24",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0025",
+   "company": "Tern Robotics",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nTern Robotics is hiring a Backend Engineering Intern.\nOpen to all graduation years.\nThis is a 3-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.tern.example/jobs/25",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0026",
+   "company": "Cobalt Works",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nCobalt Works is hiring a Frontend Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Remote",
+   "source_url": "https://careers.cobalt.example/jobs/26",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0027",
+   "company": "Ironwood Data",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nIronwood Data is hiring a Mobile Developer Intern.\nThis is a fully remote role.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Chennai, India",
+   "source_url": "https://careers.ironwood.example/jobs/27",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0028",
+   "company": "Pixelmint Ltd",
+   "title": "Data Science Intern",
+   "description": "About the role\nPixelmint Ltd is hiring a Data Science Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nStipend of ₹45,000 per month.\nThis is a 6-month internship.\n2 years of experience is expected.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.pixelmint.example/jobs/28",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": 2.0,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0029",
+   "company": "Harbor Analytics Pvt Ltd",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nHarbor Analytics Pvt Ltd is hiring a Software Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is an on-site role in our office.\nStipend of $2,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.harbor.example/jobs/29",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0030",
+   "company": "Saltmarsh AI",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a AI Engineering Intern.\nGraduating batches 2027 to 2030 are welcome.\nStipend of ₹45,000 per month.\nThis is a 3-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "London, United Kingdom",
+   "source_url": "https://careers.saltmarsh.example/jobs/30",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0031",
+   "company": "Tern Robotics",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nTern Robotics is hiring a Backend Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nStipend of ₹45,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Pune, India",
+   "source_url": "https://careers.tern.example/jobs/31",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0032",
+   "company": "Bluepeak Software",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nBluepeak Software is hiring a Frontend Engineering Intern.\nGraduating batches 2027 to 2030 are welcome.\nStipend of ₹45,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.bluepeak.example/jobs/32",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0033",
+   "company": "Harbor Analytics Pvt Ltd",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nHarbor Analytics Pvt Ltd is hiring a Mobile Developer Intern.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.harbor.example/jobs/33",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0034",
+   "company": "Fernleaf Technologies",
+   "title": "Data Science Intern",
+   "description": "About the role\nFernleaf Technologies is hiring a Data Science Intern.\nGraduating batches 2027 to 2030 are welcome.\nStipend of $2,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Remote",
+   "source_url": "https://careers.fernleaf.example/jobs/34",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0035",
+   "company": "Pixelmint Ltd",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nPixelmint Ltd is hiring a Software Engineering Intern.\nThis is a fully remote role.\nStipend of ₹45,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.pixelmint.example/jobs/35",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0036",
+   "company": "Ironwood Data",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nIronwood Data is hiring a AI Engineering Intern.\nThis is an on-site role in our office.\nThis is a 2-month internship.\n1 years of experience is expected.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Pune, India",
+   "source_url": "https://careers.ironwood.example/jobs/36",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": 1.0,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0037",
+   "company": "Cobalt Works",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nCobalt Works is hiring a Backend Engineering Intern.\nThis is a 2-month internship.\n2 years of experience is expected.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Pune, India",
+   "source_url": "https://careers.cobalt.example/jobs/37",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": 2.0,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0038",
+   "company": "Ironwood Data",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nIronwood Data is hiring a Frontend Engineering Intern.\nThis is a fully remote role.\nStipend of ₹45,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Berlin, Germany",
+   "source_url": "https://careers.ironwood.example/jobs/38",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0039",
+   "company": "Fernleaf Technologies",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nFernleaf Technologies is hiring a Mobile Developer Intern.\nOpen to all graduation years.\nThis is an on-site role in our office.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Pune, India",
+   "source_url": "https://careers.fernleaf.example/jobs/39",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0040",
+   "company": "Cobalt Works",
+   "title": "Data Science Intern",
+   "description": "About the role\nCobalt Works is hiring a Data Science Intern.\nOpen to all graduation years.\nThis is a fully remote role.\nStipend of $2,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Remote",
+   "source_url": "https://careers.cobalt.example/jobs/40",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0041",
+   "company": "Northwind Labs",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nNorthwind Labs is hiring a Software Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is an on-site role in our office.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Berlin, Germany",
+   "source_url": "https://careers.northwind.example/jobs/41",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0042",
+   "company": "Quillbyte Inc",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nQuillbyte Inc is hiring a AI Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a fully remote role.\nStipend of ₹45,000 per month.\nThis is a 3-month internship.\n2 years of experience is expected.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.quillbyte.example/jobs/42",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": 2.0,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0043",
+   "company": "Orbit Forge",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nOrbit Forge is hiring a Backend Engineering Intern.\nThis is a hybrid role with three days in the office.\nStipend of ₹45,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Bengaluru, India",
+   "source_url": "https://careers.orbit.example/jobs/43",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0044",
+   "company": "Northwind Labs",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nNorthwind Labs is hiring a Frontend Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a fully remote role.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Remote",
+   "source_url": "https://careers.northwind.example/jobs/44",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0045",
+   "company": "Lumen Systems",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nLumen Systems is hiring a Mobile Developer Intern.\nGraduating batches 2027 to 2030 are welcome.\nThis is a hybrid role with three days in the office.\nStipend of ₹45,000 per month.\nThis is a 2-month internship.\n1 years of experience is expected.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.lumen.example/jobs/45",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": 1.0,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0046",
+   "company": "Bluepeak Software",
+   "title": "Data Science Intern",
+   "description": "About the role\nBluepeak Software is hiring a Data Science Intern.\nOpen to all graduation years.\nThis is a 3-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Chennai, India",
+   "source_url": "https://careers.bluepeak.example/jobs/46",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0047",
+   "company": "Saltmarsh AI",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a Software Engineering Intern.\nThis is a 2-month internship.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Pune, India",
+   "source_url": "https://careers.saltmarsh.example/jobs/47",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0048",
+   "company": "Lumen Systems",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nLumen Systems is hiring a AI Engineering Intern.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "London, United Kingdom",
+   "source_url": "https://careers.lumen.example/jobs/48",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0049",
+   "company": "Quillbyte Inc",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nQuillbyte Inc is hiring a Backend Engineering Intern.\nGraduating batches 2027 to 2030 are welcome.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.quillbyte.example/jobs/49",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0050",
+   "company": "Cobalt Works",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nCobalt Works is hiring a Frontend Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "London, United Kingdom",
+   "source_url": "https://careers.cobalt.example/jobs/50",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0051",
+   "company": "Lumen Systems",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nLumen Systems is hiring a Mobile Developer Intern.\nThis is an on-site role in our office.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Berlin, Germany",
+   "source_url": "https://careers.lumen.example/jobs/51",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0052",
+   "company": "Ironwood Data",
+   "title": "Data Science Intern",
+   "description": "About the role\nIronwood Data is hiring a Data Science Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is an on-site role in our office.\nStipend of ₹30,000 per month.\nThis is a 3-month internship.\n1 years of experience is expected.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "London, United Kingdom",
+   "source_url": "https://careers.ironwood.example/jobs/52",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": 1.0,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0053",
+   "company": "Ironwood Data",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nIronwood Data is hiring a Software Engineering Intern.\nThis is a hybrid role with three days in the office.\nStipend of $2,000 per month.\nThis is a 3-month internship.\n1 years of experience is expected.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Chennai, India",
+   "source_url": "https://careers.ironwood.example/jobs/53",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": 1.0,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0054",
+   "company": "Ironwood Data",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nIronwood Data is hiring a AI Engineering Intern.\nThis is a hybrid role with three days in the office.\nStipend of ₹45,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Berlin, Germany",
+   "source_url": "https://careers.ironwood.example/jobs/54",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0055",
+   "company": "Quillbyte Inc",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nQuillbyte Inc is hiring a Backend Engineering Intern.\nStipend of ₹30,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.quillbyte.example/jobs/55",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0056",
+   "company": "Cobalt Works",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nCobalt Works is hiring a Frontend Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nStipend of ₹45,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Pune, India",
+   "source_url": "https://careers.cobalt.example/jobs/56",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0057",
+   "company": "Pixelmint Ltd",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nPixelmint Ltd is hiring a Mobile Developer Intern.\nThis is an on-site role in our office.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.pixelmint.example/jobs/57",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0058",
+   "company": "Harbor Analytics Pvt Ltd",
+   "title": "Data Science Intern",
+   "description": "About the role\nHarbor Analytics Pvt Ltd is hiring a Data Science Intern.\nGraduating batches 2027 to 2030 are welcome.\nThis is a fully remote role.\nStipend of ₹45,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.harbor.example/jobs/58",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0059",
+   "company": "Ironwood Data",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nIronwood Data is hiring a Software Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is a fully remote role.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Chennai, India",
+   "source_url": "https://careers.ironwood.example/jobs/59",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0060",
+   "company": "Northwind Labs",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nNorthwind Labs is hiring a AI Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a fully remote role.\nStipend of ₹45,000 per month.\nThis is a 2-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.northwind.example/jobs/60",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0061",
+   "company": "Harbor Analytics Pvt Ltd",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nHarbor Analytics Pvt Ltd is hiring a Backend Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nStipend of ₹30,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Remote",
+   "source_url": "https://careers.harbor.example/jobs/61",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0062",
+   "company": "Harbor Analytics Pvt Ltd",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nHarbor Analytics Pvt Ltd is hiring a Frontend Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is a fully remote role.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.harbor.example/jobs/62",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0063",
+   "company": "Bluepeak Software",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nBluepeak Software is hiring a Mobile Developer Intern.\nOpen to students graduating in 2028 or 2029.\nThis is an on-site role in our office.\nThis is a 2-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Chennai, India",
+   "source_url": "https://careers.bluepeak.example/jobs/63",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "onsite",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0064",
+   "company": "Northwind Labs",
+   "title": "Data Science Intern",
+   "description": "About the role\nNorthwind Labs is hiring a Data Science Intern.\nGraduating batches 2027 to 2030 are welcome.\nThis is a fully remote role.\nThis is a 2-month internship.\nYou must be located in the United States.\n1 years of experience is expected.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Berlin, Germany",
+   "source_url": "https://careers.northwind.example/jobs/64",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": [
+     "US"
+    ],
+    "min_experience": 1.0,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0065",
+   "company": "Pixelmint Ltd",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nPixelmint Ltd is hiring a Software Engineering Intern.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "London, United Kingdom",
+   "source_url": "https://careers.pixelmint.example/jobs/65",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0066",
+   "company": "Cobalt Works",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nCobalt Works is hiring a AI Engineering Intern.\nStipend of ₹45,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "London, United Kingdom",
+   "source_url": "https://careers.cobalt.example/jobs/66",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0067",
+   "company": "Cobalt Works",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nCobalt Works is hiring a Backend Engineering Intern.\nOpen to all graduation years.\nThis is an on-site role in our office.\nThis is a 2-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Remote",
+   "source_url": "https://careers.cobalt.example/jobs/67",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0068",
+   "company": "Ironwood Data",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nIronwood Data is hiring a Frontend Engineering Intern.\nGraduating batches 2027 to 2030 are welcome.\nThis is an on-site role in our office.\nStipend of ₹45,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "London, United Kingdom",
+   "source_url": "https://careers.ironwood.example/jobs/68",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0069",
+   "company": "Saltmarsh AI",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a Mobile Developer Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a fully remote role.\nStipend of ₹45,000 per month.\nThis is a 2-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Berlin, Germany",
+   "source_url": "https://careers.saltmarsh.example/jobs/69",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0070",
+   "company": "Bluepeak Software",
+   "title": "Data Science Intern",
+   "description": "About the role\nBluepeak Software is hiring a Data Science Intern.\nGraduating batches 2027 to 2030 are welcome.\nThis is a 2-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.bluepeak.example/jobs/70",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0071",
+   "company": "Lumen Systems",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nLumen Systems is hiring a Software Engineering Intern.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\n1 years of experience is expected.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "London, United Kingdom",
+   "source_url": "https://careers.lumen.example/jobs/71",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": 1.0,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0072",
+   "company": "Cobalt Works",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nCobalt Works is hiring a AI Engineering Intern.\nOpen to all graduation years.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Pune, India",
+   "source_url": "https://careers.cobalt.example/jobs/72",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0073",
+   "company": "Saltmarsh AI",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a Backend Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is an on-site role in our office.\nStipend of ₹45,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Berlin, Germany",
+   "source_url": "https://careers.saltmarsh.example/jobs/73",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0074",
+   "company": "Bluepeak Software",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nBluepeak Software is hiring a Frontend Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "London, United Kingdom",
+   "source_url": "https://careers.bluepeak.example/jobs/74",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0075",
+   "company": "Cobalt Works",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nCobalt Works is hiring a Mobile Developer Intern.\nStipend of $2,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Pune, India",
+   "source_url": "https://careers.cobalt.example/jobs/75",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0076",
+   "company": "Pixelmint Ltd",
+   "title": "Data Science Intern",
+   "description": "About the role\nPixelmint Ltd is hiring a Data Science Intern.\nThis is a fully remote role.\nStipend of $2,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Pune, India",
+   "source_url": "https://careers.pixelmint.example/jobs/76",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0077",
+   "company": "Northwind Labs",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nNorthwind Labs is hiring a Software Engineering Intern.\nThis is a fully remote role.\nThis is a 6-month internship.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Bengaluru, India",
+   "source_url": "https://careers.northwind.example/jobs/77",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0078",
+   "company": "Saltmarsh AI",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a AI Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is an on-site role in our office.\nThis is a 2-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Chennai, India",
+   "source_url": "https://careers.saltmarsh.example/jobs/78",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "onsite",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0079",
+   "company": "Bluepeak Software",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nBluepeak Software is hiring a Backend Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is an on-site role in our office.\nThis is a 6-month internship.\n1 years of experience is expected.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "London, United Kingdom",
+   "source_url": "https://careers.bluepeak.example/jobs/79",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": 1.0,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0080",
+   "company": "Fernleaf Technologies",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nFernleaf Technologies is hiring a Frontend Engineering Intern.\nOpen to all graduation years.\nThis is a hybrid role with three days in the office.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Pune, India",
+   "source_url": "https://careers.fernleaf.example/jobs/80",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0081",
+   "company": "Saltmarsh AI",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a Mobile Developer Intern.\nOpen to all graduation years.\nThis is an on-site role in our office.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Berlin, Germany",
+   "source_url": "https://careers.saltmarsh.example/jobs/81",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0082",
+   "company": "Lumen Systems",
+   "title": "Data Science Intern",
+   "description": "About the role\nLumen Systems is hiring a Data Science Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a fully remote role.\nStipend of $2,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Remote",
+   "source_url": "https://careers.lumen.example/jobs/82",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0083",
+   "company": "Northwind Labs",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nNorthwind Labs is hiring a Software Engineering Intern.\nGraduating batches 2027 to 2030 are welcome.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Berlin, Germany",
+   "source_url": "https://careers.northwind.example/jobs/83",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0084",
+   "company": "Tern Robotics",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nTern Robotics is hiring a AI Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is an on-site role in our office.\nThis is a 6-month internship.\n2 years of experience is expected.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Pune, India",
+   "source_url": "https://careers.tern.example/jobs/84",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": 2.0,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0085",
+   "company": "Cobalt Works",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nCobalt Works is hiring a Backend Engineering Intern.\nThis is an on-site role in our office.\nStipend of $2,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Pune, India",
+   "source_url": "https://careers.cobalt.example/jobs/85",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0086",
+   "company": "Quillbyte Inc",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nQuillbyte Inc is hiring a Frontend Engineering Intern.\nThis is a fully remote role.\nStipend of ₹30,000 per month.\nThis is a 3-month internship.\n2 years of experience is expected.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.quillbyte.example/jobs/86",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": 2.0,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0087",
+   "company": "Saltmarsh AI",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a Mobile Developer Intern.\nOpen to students graduating in 2028 or 2029.\nThis is a fully remote role.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Chennai, India",
+   "source_url": "https://careers.saltmarsh.example/jobs/87",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0088",
+   "company": "Tern Robotics",
+   "title": "Data Science Intern",
+   "description": "About the role\nTern Robotics is hiring a Data Science Intern.\nOpen to all graduation years.\nThis is a hybrid role with three days in the office.\nStipend of $2,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Chennai, India",
+   "source_url": "https://careers.tern.example/jobs/88",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0089",
+   "company": "Saltmarsh AI",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a Software Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is an on-site role in our office.\nThis is a 2-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Chennai, India",
+   "source_url": "https://careers.saltmarsh.example/jobs/89",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "onsite",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0090",
+   "company": "Fernleaf Technologies",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nFernleaf Technologies is hiring a AI Engineering Intern.\nGraduating batches 2027 to 2030 are welcome.\nThis is an on-site role in our office.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Chennai, India",
+   "source_url": "https://careers.fernleaf.example/jobs/90",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0091",
+   "company": "Orbit Forge",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nOrbit Forge is hiring a Backend Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is a hybrid role with three days in the office.\nStipend of $2,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Chennai, India",
+   "source_url": "https://careers.orbit.example/jobs/91",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0092",
+   "company": "Quillbyte Inc",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nQuillbyte Inc is hiring a Frontend Engineering Intern.\nOpen to all graduation years.\nThis is a fully remote role.\nThis is a 2-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Chennai, India",
+   "source_url": "https://careers.quillbyte.example/jobs/92",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0093",
+   "company": "Quillbyte Inc",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nQuillbyte Inc is hiring a Mobile Developer Intern.\nThis is a hybrid role with three days in the office.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\n2 years of experience is expected.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Pune, India",
+   "source_url": "https://careers.quillbyte.example/jobs/93",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": 2.0,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0094",
+   "company": "Saltmarsh AI",
+   "title": "Data Science Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a Data Science Intern.\nThis is an on-site role in our office.\nThis is a 6-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.saltmarsh.example/jobs/94",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0095",
+   "company": "Orbit Forge",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nOrbit Forge is hiring a Software Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nStipend of $2,000 per month.\nThis is a 6-month internship.\n1 years of experience is expected.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.orbit.example/jobs/95",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": 1.0,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0096",
+   "company": "Fernleaf Technologies",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nFernleaf Technologies is hiring a AI Engineering Intern.\nOpen to students graduating in 2028 or 2029.\nThis is a hybrid role with three days in the office.\nStipend of ₹30,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Bengaluru, India",
+   "source_url": "https://careers.fernleaf.example/jobs/96",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2028,
+     2029
+    ],
+    "remote_policy": "hybrid",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0097",
+   "company": "Bluepeak Software",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nBluepeak Software is hiring a Backend Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is an on-site role in our office.\nStipend of ₹45,000 per month.\nThis is a 2-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Bengaluru, India",
+   "source_url": "https://careers.bluepeak.example/jobs/97",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0098",
+   "company": "Northwind Labs",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nNorthwind Labs is hiring a Frontend Engineering Intern.\nThis is an on-site role in our office.\nThis is a 3-month internship.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Bengaluru, India",
+   "source_url": "https://careers.northwind.example/jobs/98",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0099",
+   "company": "Saltmarsh AI",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a Mobile Developer Intern.\nThis is a 2-month internship.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "Pune, India",
+   "source_url": "https://careers.saltmarsh.example/jobs/99",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0100",
+   "company": "Bluepeak Software",
+   "title": "Data Science Intern",
+   "description": "About the role\nBluepeak Software is hiring a Data Science Intern.\nOpen to all graduation years.\nStipend of ₹45,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.bluepeak.example/jobs/100",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0101",
+   "company": "Orbit Forge",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nOrbit Forge is hiring a Software Engineering Intern.\nOpen to all graduation years.\nThis is a hybrid role with three days in the office.\nThis is a 3-month internship.\nYou must be located in the United States.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Remote",
+   "source_url": "https://careers.orbit.example/jobs/101",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "hybrid",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0102",
+   "company": "Saltmarsh AI",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nSaltmarsh AI is hiring a AI Engineering Intern.\nThis is an on-site role in our office.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.saltmarsh.example/jobs/102",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0103",
+   "company": "Bluepeak Software",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nBluepeak Software is hiring a Backend Engineering Intern.\nOpen to all graduation years.\nThis is an on-site role in our office.\nStipend of ₹45,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Bengaluru, India",
+   "source_url": "https://careers.bluepeak.example/jobs/103",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0104",
+   "company": "Quillbyte Inc",
+   "title": "Frontend Engineering Intern",
+   "description": "About the role\nQuillbyte Inc is hiring a Frontend Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a 2-month internship.\n2 years of experience is expected.\n\nResponsibilities:\nBuild accessible interfaces in React.\nWork with designers on component libraries.\nImprove page performance.\n\nRequirements:\nJavaScript\nReact\nTypeScript\n\nNice to have:\nNext.js\nGit",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.quillbyte.example/jobs/104",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "frontend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": 2.0,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "javascript",
+     "react",
+     "typescript"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0105",
+   "company": "Pixelmint Ltd",
+   "title": "Mobile Developer Intern",
+   "description": "About the role\nPixelmint Ltd is hiring a Mobile Developer Intern.\nGraduating batches 2027 to 2030 are welcome.\nThis is a fully remote role.\nStipend of ₹30,000 per month.\nThis is a 6-month internship.\n\nResponsibilities:\nBuild features for our Android and iOS apps.\nFix bugs and improve app startup time.\n\nRequirements:\nKotlin\nGit\n\nNice to have:\nSwift\nFlutter",
+   "location": "San Francisco, United States",
+   "source_url": "https://careers.pixelmint.example/jobs/105",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "mobile",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 6,
+    "active": true,
+    "required_skills": [
+     "kotlin",
+     "git"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0106",
+   "company": "Northwind Labs",
+   "title": "Data Science Intern",
+   "description": "About the role\nNorthwind Labs is hiring a Data Science Intern.\nThis is an on-site role in our office.\nStipend of ₹45,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nAnalyse product data and build models.\nCreate dashboards and report findings.\n\nRequirements:\nPython\nPandas\nSQL\n\nNice to have:\nMachine learning\nTensorFlow",
+   "location": "Remote",
+   "source_url": "https://careers.northwind.example/jobs/106",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "data",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "onsite",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "pandas",
+     "sql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0107",
+   "company": "Pixelmint Ltd",
+   "title": "Software Engineering Intern",
+   "description": "About the role\nPixelmint Ltd is hiring a Software Engineering Intern.\nThis is a 3-month internship.\n\nResponsibilities:\nWork on a mix of services and tooling.\nReview code and learn our engineering practices.\n\nRequirements:\nGit\nJava\n\nNice to have:\nDocker",
+   "location": "Pune, India",
+   "source_url": "https://careers.pixelmint.example/jobs/107",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "general",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "git",
+     "java"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0108",
+   "company": "Cobalt Works",
+   "title": "AI Engineering Intern",
+   "description": "About the role\nCobalt Works is hiring a AI Engineering Intern.\nThis is a fully remote role.\nStipend of $2,000 per month.\nThis is a 3-month internship.\n\nResponsibilities:\nBuild LLM-powered assistants and retrieval pipelines.\nEvaluate model outputs and improve prompts.\nShip features that real users rely on.\n\nRequirements:\nPython\nLLM\nRAG\n\nNice to have:\nPyTorch\nDocker\nVector database",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.cobalt.example/jobs/108",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "ai",
+   "tags": [],
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": 3,
+    "active": true,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0109",
+   "company": "Quillbyte Inc",
+   "title": "Backend Engineering Intern",
+   "description": "About the role\nQuillbyte Inc is hiring a Backend Engineering Intern.\nFinal-year students graduating in 2029 or 2030 preferred.\nThis is a fully remote role.\nStipend of ₹45,000 per month.\nThis is a 2-month internship.\n2 years of experience is expected.\n\nResponsibilities:\nDesign and build REST APIs.\nModel data in PostgreSQL and tune queries.\nWrite tests and improve reliability.\n\nRequirements:\nPython\nSQL\nPostgreSQL\n\nNice to have:\nDocker\nRedis\nAWS",
+   "location": "Hyderabad, India",
+   "source_url": "https://careers.quillbyte.example/jobs/109",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "family": "backend",
+   "tags": [],
+   "truth": {
+    "grad_years": [
+     2029,
+     2030
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": 2.0,
+    "duration_months": 2,
+    "active": true,
+    "required_skills": [
+     "python",
+     "sql",
+     "postgresql"
+    ],
+    "duplicate_of": null
+   }
+  },
+  {
+   "external_id": "syn-0900",
+   "company": "Testcase Corp",
+   "location": "Bengaluru, India",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "source_url": "https://careers.testcase.example/jobs/900",
+   "family": "ai",
+   "title": "AI Engineering Intern",
+   "tags": [
+    "grad_year_conflict"
+   ],
+   "description": "About the role\nBuild LLM assistants.\nOnly students graduating in 2027 are eligible.\nThis is a fully remote role.\n\nRequirements:\nPython\nLLM\nRAG",
+   "truth": {
+    "grad_years": [
+     2027
+    ],
+    "remote_policy": "remote",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": null,
+    "active": true,
+    "duplicate_of": null,
+    "required_skills": [
+     "python",
+     "llm",
+     "rag"
+    ]
+   }
+  },
+  {
+   "external_id": "syn-0901",
+   "company": "Testcase Corp",
+   "location": "Bengaluru, India",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "source_url": "https://careers.testcase.example/jobs/901",
+   "family": "ai",
+   "title": "Backend Engineering Intern",
+   "tags": [
+    "semantic_only",
+    "misleading_title"
+   ],
+   "description": "About the role\nWe are building conversational assistants for customers.\nResponsibilities:\nPersist contextual memory across user sessions.\nImplement function calling so the assistant can invoke internal services.\nDesign the storage layer behind long-running chats.\n\nRequirements:\nPython\nSQL",
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": null,
+    "active": true,
+    "duplicate_of": null,
+    "required_skills": [
+     "python",
+     "sql"
+    ]
+   }
+  },
+  {
+   "external_id": "syn-0902",
+   "company": "Testcase Corp",
+   "location": "Bengaluru, India",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "source_url": "https://careers.testcase.example/jobs/902",
+   "family": "ai",
+   "title": "ML Engineering Intern",
+   "tags": [
+    "remote_exceptional"
+   ],
+   "description": "About the role\nWork on model training.\nRemote work is possible only as an exception, case by case.\n\nRequirements:\nPython\nPyTorch",
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote_exceptional",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": null,
+    "active": true,
+    "duplicate_of": null,
+    "required_skills": [
+     "python",
+     "pytorch"
+    ]
+   }
+  },
+  {
+   "external_id": "syn-0903",
+   "company": "Testcase Corp",
+   "location": "Bengaluru, India",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "source_url": "https://careers.testcase.example/jobs/903",
+   "family": "general",
+   "title": "Software Intern",
+   "tags": [
+    "missing_eligibility"
+   ],
+   "description": "About the role\nGeneral engineering internship.\n\nRequirements:\nGit",
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": null,
+    "active": true,
+    "duplicate_of": null,
+    "required_skills": [
+     "git"
+    ]
+   }
+  },
+  {
+   "external_id": "syn-0904",
+   "company": "Testcase Corp",
+   "location": "Bengaluru, India",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "source_url": "https://careers.testcase.example/jobs/904",
+   "family": "data",
+   "title": "Data Science Intern",
+   "tags": [
+    "us_only"
+   ],
+   "description": "About the role\nAnalyse data.\nYou must be located in the United States.\nThis is a fully remote role.\n\nRequirements:\nPython\nPandas",
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "remote",
+    "countries": [
+     "US"
+    ],
+    "min_experience": null,
+    "duration_months": null,
+    "active": true,
+    "duplicate_of": null,
+    "required_skills": [
+     "python",
+     "pandas"
+    ]
+   }
+  },
+  {
+   "external_id": "syn-0905",
+   "company": "Testcase Corp",
+   "location": "Bengaluru, India",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "source_url": "https://careers.testcase.example/jobs/905",
+   "family": "backend",
+   "title": "Backend Engineering Intern",
+   "tags": [
+    "contradictory"
+   ],
+   "description": "About the role\nThis is a fully remote role.\nAll employees must work on-site five days a week.\n\nRequirements:\nPython\nSQL",
+   "truth": {
+    "grad_years": null,
+    "remote_policy": "contradictory",
+    "countries": null,
+    "min_experience": null,
+    "duration_months": null,
+    "active": true,
+    "duplicate_of": null,
+    "required_skills": [
+     "python",
+     "sql"
+    ]
+   }
+  },
+  {
+   "external_id": "syn-0906",
+   "company": "Testcase Corp",
+   "location": "Bengaluru, India",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2026-06-30T00:00:00+00:00",
+   "source_url": "https://careers.testcase.example/jobs/906",
+   "family": "frontend",
+   "title": "Frontend Engineering Intern",
+   "tags": [
+    "expired"
+   ],
+   "description": "About the role\nBuild interfaces.\n\nRequirements:\nReact\nTypeScript",
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": null,
+    "active": false,
+    "duplicate_of": null,
+    "required_skills": [
+     "react",
+     "typescript"
+    ]
+   }
+  },
+  {
+   "external_id": "syn-0907",
+   "company": "Testcase Corp",
+   "location": "Bengaluru, India",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "source_url": "https://careers.testcase.example/jobs/907",
+   "family": "backend",
+   "title": "Backend Engineering Intern",
+   "tags": [
+    "up_to_pay"
+   ],
+   "description": "About the role\nBuild APIs. Earn up to ₹90,000 per month with performance incentives.\n\nRequirements:\nPython\nFastAPI",
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": null,
+    "active": true,
+    "duplicate_of": null,
+    "required_skills": [
+     "python",
+     "fastapi"
+    ]
+   }
+  },
+  {
+   "external_id": "syn-0908",
+   "company": "Testcase Corp",
+   "location": "Bengaluru, India",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "source_url": "https://careers.testcase.example/jobs/908",
+   "family": "ai",
+   "title": "AI Engineering Intern",
+   "tags": [
+    "ai_react"
+   ],
+   "description": "About the role\nBuild React interfaces for an AI writing assistant that calls LLM APIs.\n\nRequirements:\nReact\nTypeScript\nLLM",
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": null,
+    "active": true,
+    "duplicate_of": null,
+    "required_skills": [
+     "react",
+     "typescript",
+     "llm"
+    ]
+   }
+  },
+  {
+   "external_id": "syn-0909",
+   "company": "Testcase Corp",
+   "location": "Bengaluru, India",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "source_url": "https://careers.testcase.example/jobs/901?utm_source=mirror",
+   "family": "ai",
+   "title": "Backend Engineering Intern",
+   "tags": [
+    "exact_duplicate"
+   ],
+   "description": "About the role\nWe are building conversational assistants for customers.\nResponsibilities:\nPersist contextual memory across user sessions.\nImplement function calling so the assistant can invoke internal services.\nDesign the storage layer behind long-running chats.\n\nRequirements:\nPython\nSQL",
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": null,
+    "active": true,
+    "duplicate_of": "syn-0901",
+    "required_skills": [
+     "python",
+     "sql"
+    ]
+   }
+  },
+  {
+   "external_id": "syn-0910",
+   "company": "Testcase Corp",
+   "location": "Bengaluru, India",
+   "published_at": "2026-11-15T00:00:00+00:00",
+   "expires_at": "2027-06-30T00:00:00+00:00",
+   "source_url": "https://mirror.example/x",
+   "family": "ai",
+   "title": "Backend Engineering Intern",
+   "tags": [
+    "whitespace_duplicate"
+   ],
+   "description": "  About the role\n  We are building conversational assistants for customers.\n  Responsibilities:\n  Persist contextual memory across user sessions.\n  Implement function calling so the assistant can invoke internal services.\n  Design the storage layer behind long-running chats.\n  \n  Requirements:\n  Python\n  SQL  ",
+   "truth": {
+    "grad_years": null,
+    "remote_policy": null,
+    "countries": null,
+    "min_experience": null,
+    "duration_months": null,
+    "active": true,
+    "duplicate_of": "syn-0901",
+    "required_skills": [
+     "python",
+     "sql"
+    ]
+   }
+  }
+ ]
+}
