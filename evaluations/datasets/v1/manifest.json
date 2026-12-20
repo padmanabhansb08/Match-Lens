@@ -1,0 +1,33 @@
+{
+ "version": "v1",
+ "label_source": "derived",
+ "human_reviewed_pairs": 0,
+ "profiles": 10,
+ "jobs": 121,
+ "pairs": 1210,
+ "split_profiles": {
+  "dev": [
+   "ai_2029",
+   "backend_2029",
+   "frontend_2028",
+   "mobile_2028",
+   "data_2029",
+   "general_2029"
+  ],
+  "val": [
+   "ai_remote_only_2029",
+   "embedded_hw_2029"
+  ],
+  "test": [
+   "us_ai_2027",
+   "ai_react_2028"
+  ]
+ },
+ "recommendable_pairs": 140,
+ "labels_sha256": "f7fcdc6747f08d166b4313f3f6b007f243944d22836b90b444bfb5b5d19cefc5",
+ "caveats": [
+  "Labels derive from a rubric over generator ground truth; they test plumbing and known failure modes, not real-world relevance.",
+  "Splits are by profile; the job corpus is shared across splits (no per-split job leakage control beyond exact-duplicate marking).",
+  "annotation_candidates.csv is unlabelled; human_reviewed_pairs stays 0 until filled."
+ ]
+}
