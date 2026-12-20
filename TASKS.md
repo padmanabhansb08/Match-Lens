@@ -23,4 +23,5 @@ Statuses: NOT STARTED | IN PROGRESS | IMPLEMENTED | VERIFIED | BLOCKED
 | Evaluation lab + dashboard | NOT STARTED | |
 | Feedback system | NOT STARTED | |
 | Frontend (Next.js) | NOT STARTED | node 26 / npm available |
-| Docker / CI | NOT STARTED | |
+| Docker Compose (db only) | IMPLEMENTED | `docker compose up -d db` works locally; no backend/frontend images yet |
+| GitHub Actions backend workflow | IMPLEMENTED, UNVERIFIED | .github/workflows/backend.yml has never run; do not treat CI as passing until a run is green |
