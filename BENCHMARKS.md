@@ -183,3 +183,23 @@ The keyword lists were written after reading the v2 text pools, so this is optim
 
 Pipeline tie-in (tests, not a benchmark): under `require remote`, an on-site Bengaluru AI job is excluded without the
 exception and included with it, an on-site frontend job stays excluded, and a forgotten exception stops applying.
+
+
+---
+# LLM adapters - what is and is not measured (2026-12-20)
+**No LLM was called.** No API key for Gemini/OpenAI-compatible services was available, Ollama is not installed, and
+the machine could not reach the network when last tested. Everything below was verified against mock HTTP transports
+that mimic each vendor's request/response shape; the shapes come from my knowledge of the public APIs and were not
+re-checked against live servers.
+
+| verified (mock) | detail |
+|---|---|
+| request shapes, auth header, JSON mode, system prompt | OpenAI-compatible, Gemini (key in header, not URL), Ollama |
+| error mapping | 401/403 -> auth, 400/404 -> bad request, 429 -> rate limit (Retry-After honoured, capped), 5xx/connect -> unavailable, timeout, 200-but-unusable (empty, blocked, truncated JSON) -> bad response |
+| reliability | bounded retries with exponential backoff + jitter, no retry on non-retryable errors, circuit breaker open/half-open/close, usage + optional cost accounting |
+| privacy | API key absent from repr, exceptions, logs and URLs; prompts and provider bodies never logged or echoed |
+| safety of LLM output | closed vocabularies, grounding in the user's words, hard/destructive intents held as *pending confirmation*, fallback to rules/template on any failure, injection text cannot apply changes |
+
+Run `python scripts/run_llm_eval.py` with a provider configured to measure paraphrase understanding, wrong-apply rate,
+grounded-claim rate, fallback rate, latency, tokens and cost. Without a provider it prints "NOT RUN" and records nothing.
+`--selftest` exercises the plumbing against a mock and is labelled as not a measurement.

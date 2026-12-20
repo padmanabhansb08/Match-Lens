@@ -76,3 +76,11 @@ Files: `memory/model.py` (read `apply` and `evaluate`), `memory/extractor.py`, `
 - **Concurrency**: `pg_advisory_xact_lock(7001, user_id)` makes two simultaneous statements for one user run one after the other (`test_concurrent_updates_are_serialised_and_none_is_lost`).
 - **Evaluation lesson (F004)**: tests written by the parser's author pass 100%; 24 paraphrases exposed 3 dangerous misparses. Always test with wording the code was not built around.
 - Exercises: (1) add a `priority` field and make `prefer` matches add a small ranking boost; (2) support lists ("remote or hybrid") as two soft preferences; (3) add redo; (4) add a profile-fact intent for 'I graduate in 2029'.
+
+## Milestone 10 — LLM adapters
+Files: `llm/base.py` (ResilientProvider), `llm/adapters.py`, `memory/llm_extractor.py`.
+- **Layering**: adapter = one attempt and typed errors; wrapper = retries/backoff/breaker. Test the wrapper with a scripted fake and an injected `sleeper` so tests never wait.
+- **Retry only what can succeed later**: timeouts/5xx/429 yes; 401/400/bad JSON no. Backoff `base * 2^(n-1)` with jitter; a 429 `Retry-After` overrides it (capped).
+- **LLM as proposer**: closed vocabularies + 'is this actually in the user's sentence?' grounding + human confirmation for anything hard. This is the answer to 'what stops the model from changing my data?'.
+- **Honesty about testing**: mocks prove our handling of the documented shapes, not that the vendor matches them.
+- Exercises: (1) add a `max_total_tokens` budget to ResilientProvider that refuses calls once exceeded; (2) add a fourth provider; (3) make the explanation prompt ask for JSON-schema output and validate with pydantic before the evidence validator; (4) run `run_llm_eval.py` against a local Ollama model and record the result in BENCHMARKS.md.

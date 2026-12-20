@@ -61,6 +61,11 @@ cd backend
 - Pipeline: `recommend(..., memory=prefs)` excludes jobs violating hard preferences (after eligibility), unknown attribute -> verification, all-excluded -> PREFERENCES_TOO_RESTRICTIVE.
 - Ops lesson: I once chained `alembic downgrade -1` after an unverified failed upgrade; it dropped job_embeddings.content_hash. Repaired by backfilling from jobs.content_hash and `alembic stamp`; all 282 embeddings intact.
 
+## LLM adapters (2026-12-20)
+- Code: app/llm/{errors,base,http,adapters,factory}.py, app/memory/llm_extractor.py; config via MATCHLENS_LLM_* (see .env.example); eval `python scripts/run_llm_eval.py` (exits 2 / NOT RUN without a provider). 234 tests pass.
+- LLM-proposed require/exclude/remove/exception intents are never applied automatically: `StatementResult.pending_confirmation` + `MemoryStore.confirm_pending`.
+- Docker Desktop needed restarting again after the session restarted.
+
 ## Not done / known issues
 - 0 human-reviewed labels. Spec aims for 200; the blank sheet needs a person to fill it.
 - Open policy question F001b: jobs with no eligibility info at all (syn-0903) -> engine says ELIGIBLE; labels say verify.

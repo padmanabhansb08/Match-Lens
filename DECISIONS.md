@@ -37,3 +37,7 @@
 - D36 'Forget' deactivates (reversible, audited). Only `purge(confirm=True)` physically deletes; it writes an audit event with a row count and no content.
 - D37 Concurrent updates are serialised with a per-user advisory transaction lock; an optional `expected_head` rejects stale writes.
 - D38 A half-understood clause is refused, never partially applied (F004). Unknown job attributes under a hard preference -> VERIFY, not exclude.
+- D39 Providers implement one HTTP attempt; reliability (bounded retries, backoff, circuit breaker, accounting) is a wrapper, so every provider gets identical behaviour and tests.
+- D40 LLM output is a proposal: closed vocabularies, grounding in the user's words, unknown fields forbidden; hard/destructive intents (require, exclude, remove, exception) wait for explicit confirmation. Rules run first; the LLM is asked only about clauses the rules refuse.
+- D41 API keys are SecretStr, sent in headers (Gemini: x-goog-api-key), never in URLs, logs, reprs or error text. Base URLs must be https (loopback excepted), without credentials, not link-local.
+- D42 With no provider configured (default) behaviour is exactly the deterministic path; absence of a provider is not an error.
