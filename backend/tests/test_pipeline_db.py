@@ -161,3 +161,61 @@ def test_retrieval_failure_is_not_reported_as_empty_result(env, monkeypatch):
     r = pipeline.recommend(s, emb, prof(), Q, "t", RankingConfig(), NOW)
     assert r.zero_match == ZeroMatch.RETRIEVAL_FAILURE and "timed out" in r.funnel.retrieval_error
     assert r.recommended == []
+
+
+# ---------------- preference memory integration ----------------
+from app.memory.engine import say  # noqa: E402
+
+
+def mem(*statements):
+    prefs = []
+    for st in statements:
+        prefs, _ = say(prefs, st, NOW)
+    return prefs
+
+
+def pjob(i, company, title, desc, location="Bengaluru, India"):
+    return {"external_id": f"p{i}", "company": company, "title": title, "published_at": PUB, "location": location,
+            "description": f"About the role\n{desc}\n\nRequirements:\nPython"}
+
+
+PREF_JOBS = [
+    pjob(1, "A", "AI Engineering Intern",
+         "Build LLM assistants and retrieval pipelines. This is an on-site role in our office."),
+    pjob(2, "B", "Frontend Engineering Intern",
+         "Build accessible interfaces with React components. This is an on-site role in our office."),
+    pjob(3, "C", "AI Engineering Intern", "Build LLM assistants and retrieval pipelines. This is a fully remote role.",
+         location="Remote"),
+]
+
+
+@pytest.mark.parametrize("env", [PREF_JOBS], indirect=True)
+def test_hard_preference_exclusion_and_exception(env):
+    s, emb = env
+    cfg = RankingConfig(threshold=0.0, max_per_company=99)
+    only_remote = mem("I only want remote internships.")
+    r = pipeline.recommend(s, emb, prof(), Q, "t", cfg, NOW, memory=only_remote)
+    ids = {x.job_id for x in r.recommended}
+    assert "p3" in ids and "p1" not in ids and "p2" not in ids
+    assert {e for e, _ in r.excluded_by_preferences} >= {"p1", "p2"} and r.funnel.preference_excluded >= 2
+
+    with_exc = mem("I only want remote internships.", "Actually, Bengaluru is fine for AI roles.")
+    r2 = pipeline.recommend(s, emb, prof(), Q, "t", cfg, NOW, memory=with_exc)
+    ids2 = {x.job_id for x in r2.recommended}
+    assert "p1" in ids2 and "p2" not in ids2                       # AI in Bengaluru allowed; frontend still not
+
+    forgot = mem("I only want remote internships.", "Bengaluru is fine for AI roles.",
+                 "Forget the Bengaluru exception.")
+    r3 = pipeline.recommend(s, emb, prof(), Q, "t", cfg, NOW, memory=forgot)
+    assert "p1" not in {x.job_id for x in r3.recommended}          # forgotten preference no longer affects results
+
+
+@pytest.mark.parametrize("env", [PREF_JOBS[:2]], indirect=True)
+def test_unknown_work_mode_goes_to_verification_under_a_hard_preference(env):
+    s, emb = env
+    r = pipeline.recommend(s, emb, prof(), Q, "t", RankingConfig(threshold=0.0), NOW,
+                           memory=mem("I only want remote internships."))
+    pads = [x for x in r.recommended if x.job_id.startswith("pad")]
+    assert r.funnel.preference_excluded >= 2
+    # pad jobs state no work mode -> VERIFY (unknown), never silently included or excluded
+    assert not pads and any(x.job_id.startswith("pad") for x in r.verification)

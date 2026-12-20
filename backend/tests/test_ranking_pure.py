@@ -96,3 +96,11 @@ def test_zero_match_classification(kw, expected):
 
 def test_restrictive_preferences_flag():
     assert classify(funnel(retrieved=0), hard_prefs_excluded_all=True) == ZeroMatch.PREFERENCES_TOO_RESTRICTIVE
+
+
+def test_every_eligible_job_removed_by_preferences_is_preferences_too_restrictive():
+    f = funnel(retrieved=30, ineligible=10, eligible_before_prefs=20, preference_excluded=20)
+    assert classify(f) == ZeroMatch.PREFERENCES_TOO_RESTRICTIVE
+    # a partial exclusion is not "too restrictive": the rest fell below the threshold
+    assert classify(funnel(retrieved=30, ineligible=10, eligible_before_prefs=20, preference_excluded=5,
+                           below_threshold=15)) == ZeroMatch.NO_RELEVANT_JOBS
