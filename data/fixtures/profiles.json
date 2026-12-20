@@ -1,0 +1,356 @@
+{
+ "synthetic": true,
+ "note": "All ten profiles are fictional. No real person is represented.",
+ "profiles": [
+  {
+   "key": "ai_2029",
+   "split": "dev",
+   "name": "Asha (fictional)",
+   "graduation_year": 2029,
+   "country": "IN",
+   "remote_only": false,
+   "experience_years": 0,
+   "skills": [
+    "python",
+    "llm",
+    "rag",
+    "pytorch"
+   ],
+   "primary_families": [
+    "ai"
+   ],
+   "secondary_families": [
+    "data",
+    "backend"
+   ],
+   "intent_statement": "I want to build products that real people use, powered by large language models and retrieval, and evaluate how well they work.",
+   "intent_variants": [
+    "I want to make software that can hold a conversation, remember context and answer from company documents.",
+    "I am interested in applying machine learning to text so that products can understand what users ask for."
+   ],
+   "projects": [
+    "Built a document question-answering bot that retrieves passages and cites them, using embeddings and a vector index."
+   ],
+   "preferred_locations": [
+    "Bengaluru",
+    "IN"
+   ],
+   "work_style": "any",
+   "open_to_remote": true
+  },
+  {
+   "key": "backend_2029",
+   "split": "dev",
+   "name": "Bhaskar (fictional)",
+   "graduation_year": 2029,
+   "country": "IN",
+   "remote_only": false,
+   "experience_years": 0,
+   "skills": [
+    "python",
+    "sql",
+    "postgresql",
+    "docker",
+    "fastapi"
+   ],
+   "primary_families": [
+    "backend"
+   ],
+   "secondary_families": [
+    "general",
+    "ai"
+   ],
+   "intent_statement": "I enjoy designing the services and databases behind applications, writing tests and making systems reliable.",
+   "intent_variants": [
+    "I like making sure data is stored correctly and requests come back quickly even when many people use a product.",
+    "I want to own a service end to end, from writing it to keeping it running."
+   ],
+   "projects": [
+    "Wrote a REST API with FastAPI and PostgreSQL for a campus event tracker, with automated tests."
+   ],
+   "preferred_locations": [
+    "Hyderabad",
+    "IN"
+   ],
+   "work_style": "hybrid",
+   "open_to_remote": true
+  },
+  {
+   "key": "frontend_2028",
+   "split": "dev",
+   "name": "Chitra (fictional)",
+   "graduation_year": 2028,
+   "country": "IN",
+   "remote_only": false,
+   "experience_years": 1,
+   "skills": [
+    "react",
+    "typescript",
+    "javascript",
+    "next.js"
+   ],
+   "primary_families": [
+    "frontend"
+   ],
+   "secondary_families": [
+    "mobile",
+    "general"
+   ],
+   "intent_statement": "I like crafting accessible user interfaces and working closely with designers on how pages look and perform.",
+   "intent_variants": [
+    "I care about how websites look and feel to customers, including people who use assistive technology.",
+    "I want to build the screens in a browser that people click through, and make them fast."
+   ],
+   "projects": [
+    "Built a responsive portfolio site and a React dashboard with accessible components."
+   ],
+   "preferred_locations": [
+    "Bengaluru",
+    "Pune"
+   ],
+   "work_style": "any",
+   "open_to_remote": true
+  },
+  {
+   "key": "mobile_2028",
+   "split": "dev",
+   "name": "Dev (fictional)",
+   "graduation_year": 2028,
+   "country": "IN",
+   "remote_only": false,
+   "experience_years": 0,
+   "skills": [
+    "kotlin",
+    "swift",
+    "flutter",
+    "git"
+   ],
+   "primary_families": [
+    "mobile"
+   ],
+   "secondary_families": [
+    "frontend",
+    "general"
+   ],
+   "intent_statement": "I want to build apps for phones and fix the bugs that affect people using them every day.",
+   "intent_variants": [
+    "I want to work on the application that customers install on their handset.",
+    "I enjoy making things work smoothly on small screens and flaky connections."
+   ],
+   "projects": [
+    "Developed an Android habit-tracking app in Kotlin with offline storage."
+   ],
+   "preferred_locations": [
+    "Chennai",
+    "IN"
+   ],
+   "work_style": "any",
+   "open_to_remote": true
+  },
+  {
+   "key": "data_2029",
+   "split": "dev",
+   "name": "Esha (fictional)",
+   "graduation_year": 2029,
+   "country": "IN",
+   "remote_only": false,
+   "experience_years": 0,
+   "skills": [
+    "python",
+    "pandas",
+    "sql",
+    "machine learning"
+   ],
+   "primary_families": [
+    "data"
+   ],
+   "secondary_families": [
+    "ai",
+    "backend"
+   ],
+   "intent_statement": "I want to analyse product data, build predictive models and present the findings in dashboards.",
+   "intent_variants": [
+    "I enjoy digging into logs and spreadsheets to explain why numbers move.",
+    "I want to forecast what will happen next and test whether product changes work."
+   ],
+   "projects": [
+    "Analysed public transport data with pandas and built a ridership forecasting notebook."
+   ],
+   "preferred_locations": [
+    "Pune",
+    "IN"
+   ],
+   "work_style": "hybrid",
+   "open_to_remote": true
+  },
+  {
+   "key": "general_2029",
+   "split": "dev",
+   "name": "Farid (fictional)",
+   "graduation_year": 2029,
+   "country": "IN",
+   "remote_only": false,
+   "experience_years": 0,
+   "skills": [
+    "java",
+    "git",
+    "python"
+   ],
+   "primary_families": [
+    "general"
+   ],
+   "secondary_families": [
+    "backend",
+    "mobile"
+   ],
+   "intent_statement": "I am open to a broad internship where I review code and learn good practices across different services.",
+   "intent_variants": [
+    "I would like a varied internship where I can try different parts of the stack and learn from senior engineers.",
+    "I want to help colleagues by improving the tools they use every day."
+   ],
+   "projects": [
+    "Maintained a command-line tool for a student club and fixed bugs in an open-source Java library."
+   ],
+   "preferred_locations": [
+    "IN"
+   ],
+   "work_style": "any",
+   "open_to_remote": true
+  },
+  {
+   "key": "ai_remote_only_2029",
+   "split": "val",
+   "name": "Gauri (fictional)",
+   "graduation_year": 2029,
+   "country": "IN",
+   "remote_only": true,
+   "experience_years": 0,
+   "skills": [
+    "python",
+    "llm",
+    "rag"
+   ],
+   "primary_families": [
+    "ai"
+   ],
+   "secondary_families": [
+    "data"
+   ],
+   "intent_statement": "I want to work remotely on assistants that answer questions using documents, and measure their quality.",
+   "intent_variants": [
+    "I want a fully remote position building software that talks to customers and finds answers in knowledge bases.",
+    "I am interested in checking how reliable automated answers are."
+   ],
+   "projects": [
+    "Fine-tuned a small language model for a FAQ assistant and measured its answer accuracy."
+   ],
+   "preferred_locations": [
+    "IN"
+   ],
+   "work_style": "remote",
+   "open_to_remote": true
+  },
+  {
+   "key": "embedded_hw_2029",
+   "split": "val",
+   "name": "Hari (fictional)",
+   "graduation_year": 2029,
+   "country": "IN",
+   "remote_only": false,
+   "experience_years": 0,
+   "skills": [
+    "c",
+    "rtos",
+    "verilog"
+   ],
+   "primary_families": [
+    "embedded"
+   ],
+   "secondary_families": [],
+   "intent_statement": "I want to write low-level software for microcontrollers and hardware devices.",
+   "intent_variants": [
+    "I enjoy programming devices close to the hardware where memory and timing matter.",
+    "I want to work on firmware for sensors and boards."
+   ],
+   "projects": [
+    "Programmed a microcontroller to read sensors and log the data over a serial port."
+   ],
+   "preferred_locations": [
+    "Chennai",
+    "IN"
+   ],
+   "work_style": "onsite",
+   "open_to_remote": true
+  },
+  {
+   "key": "us_ai_2027",
+   "split": "test",
+   "name": "Ivy (fictional)",
+   "graduation_year": 2027,
+   "country": "US",
+   "remote_only": false,
+   "experience_years": 1,
+   "skills": [
+    "python",
+    "llm",
+    "pytorch",
+    "docker"
+   ],
+   "primary_families": [
+    "ai"
+   ],
+   "secondary_families": [
+    "backend",
+    "data"
+   ],
+   "intent_statement": "I want to train and ship language model features, and keep them running reliably in containers.",
+   "intent_variants": [
+    "I want to ship features that use text understanding, and package them so they run anywhere.",
+    "I want to train neural networks and put them in production."
+   ],
+   "projects": [
+    "Trained a text classifier with PyTorch and served it from a Docker container."
+   ],
+   "preferred_locations": [
+    "San Francisco",
+    "US"
+   ],
+   "work_style": "any",
+   "open_to_remote": true
+  },
+  {
+   "key": "ai_react_2028",
+   "split": "test",
+   "name": "Jai (fictional)",
+   "graduation_year": 2028,
+   "country": "IN",
+   "remote_only": false,
+   "experience_years": 0,
+   "skills": [
+    "react",
+    "typescript",
+    "llm",
+    "python"
+   ],
+   "primary_families": [
+    "ai",
+    "frontend"
+   ],
+   "secondary_families": [],
+   "intent_statement": "I want to build web interfaces for AI writing assistants that call language model services.",
+   "intent_variants": [
+    "I want to build the browser front end for a chat-based writing helper.",
+    "I like combining user interface work with smart text features."
+   ],
+   "projects": [
+    "Built a React interface for a writing assistant that calls a language model API."
+   ],
+   "preferred_locations": [
+    "Bengaluru",
+    "Hyderabad"
+   ],
+   "work_style": "any",
+   "open_to_remote": true
+  }
+ ]
+}
