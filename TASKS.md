@@ -10,7 +10,7 @@ Statuses: NOT STARTED | IN PROGRESS | IMPLEMENTED | VERIFIED | BLOCKED
 | In-memory BM25 reference baseline | VERIFIED | tests/test_retrieval_metrics.py |
 | Ranking metrics (P@k, R@k, MRR, NDCG, hit rate) | VERIFIED | hand-computed expectations |
 | PostgreSQL + pgvector + Alembic schema | VERIFIED | 27 tables; upgrade/downgrade/upgrade ran clean; 6 integration tests (FTS weighting, pgvector cosine, dim check, unique/CHECK constraints) |
-| Auth, profiles, preferences/memory | NOT STARTED | |
+| Preference memory: versioned reducer, rule-based parser, conflicts, exceptions, forget+cascade, temporary, undo, confirmed purge, advisory-lock concurrency, pipeline hook | VERIFIED (deterministic path) | 54 scenarios, 23 pure + 8 Postgres + 2 pipeline tests incl. concurrency, experiment 43. NOT done: LLM extractor, auth/profiles/resume upload, conversation API, memory UI, profile-fact extraction (graduation year etc.), hard/soft 'priority' weights |
 | Job ingestion: CSV/JSON import, normalisation, rule extraction w/ evidence, idempotency, dedup, versioning, expiry | VERIFIED | 20 new tests (units + Postgres); live DB import then re-import = 0 changes. NOT done: manual-paste/URL fetch/ATS feeds, admin stats UI, API endpoints, cache invalidation |
 | 10 fictional profiles + derived labels (1210 pairs, dev/val/test by profile) | VERIFIED | 10 dataset tests; labels.csv + manifest.json in evaluations/datasets/v1; loaded to evaluation_labels. ALL labels are `derived`; 0 human-reviewed (200-pair blank annotation sheet exported) |
 | 100+ job synthetic dev set | IMPLEMENTED | 121 jobs in data/fixtures/synthetic_jobs.json (110 templated + 11 deliberate edge cases). Jobs only: no candidate profiles or relevance labels yet, so nothing is evaluable |

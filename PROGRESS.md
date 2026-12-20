@@ -56,6 +56,11 @@ cd backend
 - Source document id = job:<external_id>@<content_hash8>, so an edited job invalidates old explanations (tested).
 - No LLM provider adapter exists yet; the LLM path is tested with a clearly-labelled fake only.
 
+## Preference memory (2026-12-20)
+- Code: app/memory/{model,taxonomy,extractor,engine,store}.py; migration 8f675d661e00; scenarios via `python scripts/build_memory_scenarios.py`; eval `python scripts/run_memory_eval.py`. 172 tests pass.
+- Pipeline: `recommend(..., memory=prefs)` excludes jobs violating hard preferences (after eligibility), unknown attribute -> verification, all-excluded -> PREFERENCES_TOO_RESTRICTIVE.
+- Ops lesson: I once chained `alembic downgrade -1` after an unverified failed upgrade; it dropped job_embeddings.content_hash. Repaired by backfilling from jobs.content_hash and `alembic stamp`; all 282 embeddings intact.
+
 ## Not done / known issues
 - 0 human-reviewed labels. Spec aims for 200; the blank sheet needs a person to fill it.
 - Open policy question F001b: jobs with no eligibility info at all (syn-0903) -> engine says ELIGIBLE; labels say verify.

@@ -67,3 +67,12 @@ Files: `explanations/validator.py` (read this first), `template.py`, `service.py
 - **Prompt injection**: job text is data. It is fenced in the prompt, never echoed by the template, and probability language is rejected even if the quote is real.
 - **Honest limit (F003)**: evidence can be true while the sentence around it is misleading.
 - Exercises: (1) add a claim type for `min_experience` with its own mutation test; (2) make the validator reject a `why_matches` claim whose text names a skill absent from its excerpt; (3) add a `compare_jobs` function that diffs two explanations' missing-skill sets.
+
+## Milestone 9 — preference memory
+Files: `memory/model.py` (read `apply` and `evaluate`), `memory/extractor.py`, `memory/store.py`.
+- **State machine, not a prompt**: all changes go through `apply(prefs, intent, ...) -> new prefs + Change records`. Because it is pure, 54 scenarios run in milliseconds and an LLM can never write state directly.
+- **Exceptions**: "remote only" + "Bengaluru is fine for AI roles" becomes `require remote` + `exception(remote, when location=Bengaluru & role_family=ai)`; the job is excluded unless every `when` condition is *known* true.
+- **Undo** = restore each version row's `before` snapshot, recorded as its own change set, so history stays append-only.
+- **Concurrency**: `pg_advisory_xact_lock(7001, user_id)` makes two simultaneous statements for one user run one after the other (`test_concurrent_updates_are_serialised_and_none_is_lost`).
+- **Evaluation lesson (F004)**: tests written by the parser's author pass 100%; 24 paraphrases exposed 3 dangerous misparses. Always test with wording the code was not built around.
+- Exercises: (1) add a `priority` field and make `prefer` matches add a small ranking boost; (2) support lists ("remote or hybrid") as two soft preferences; (3) add redo; (4) add a profile-fact intent for 'I graduate in 2029'.

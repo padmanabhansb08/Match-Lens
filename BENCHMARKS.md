@@ -155,3 +155,31 @@ These show each rule fires; because the same author wrote the mutations and the 
 a real LLM's mistakes would be caught. 100% here is expected, not a quality claim.
 
 Spec target "grounded explanation rate >= 95%" is trivially met by template text and untested for LLM text.
+
+
+---
+# Preference memory (experiment 43, 2026-12-20)
+`scripts/run_memory_eval.py`. Deterministic: no LLM. **54 scenarios and the parser were written by the same AI
+assistant**, and the expected outcomes are the author's intent (not human-reviewed), so the first block is a
+regression suite, not evidence of generalisation.
+
+| measure | result |
+|---|---|
+| scenario pass rate (outcome class per turn + exact final live preferences + retention + probes + undo) | 54 / 54 |
+| preference retention (unaffected preferences surviving the last change), 11 scenarios | 100% |
+| contradiction handling (6 scenarios with a conflict: state left as intended) | 6 / 6 |
+| job-verdict probes (INCLUDE / EXCLUDE / VERIFY under the preferences) | 20 / 20 |
+
+Spec target "at least 50 preference-change scenarios": met (54), but authored by the implementer.
+
+**Paraphrase robustness** (24 statements written to avoid the parser's patterns):
+**4 truly understood, 2 correctly left unchanged, 18 unparsed (safe), 0 wrong parses** after the F004 fixes
+(before the fixes: 3 wrong parses). The rule-based grammar understands only a small share of natural phrasing.
+
+**Role taxonomy** (keyword classifier, used to evaluate "AI roles" style preferences against jobs): primary family
+matches the generator's ground truth for 147 / 158 v2 jobs (93.0%), any-overlap 96.8%. Weakest: backend 78%,
+frontend 88%. Misses are mostly generic-title or vocabulary-gap jobs and the deliberately misleading-title cases.
+The keyword lists were written after reading the v2 text pools, so this is optimistic.
+
+Pipeline tie-in (tests, not a benchmark): under `require remote`, an on-site Bengaluru AI job is excluded without the
+exception and included with it, an on-site frontend job stays excluded, and a forgotten exception stops applying.

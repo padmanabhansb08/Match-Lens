@@ -32,3 +32,8 @@
 - D31 'Unknown' is a first-class claim (`absent_field`), verified as an absence against the job record - never silently dropped or inferred.
 - D32 Template output goes through the same validator as LLM output; any rejection of a template claim is treated as a generator bug.
 - D33 Hiring-probability / guarantee wording is rejected for every source, including excerpts that are real text.
+- D34 Preferences are typed (require/prefer/avoid/exclude/exception) with a `when` clause; exceptions relax a specific rule and are retired with it (cascade). Only a pure reducer changes state, so an LLM extractor can only propose intents.
+- D35 Contradiction policy: without an explicit replacement cue ('actually', 'instead', 'no longer') a conflicting statement changes nothing and asks; with a cue the old rule is deactivated (never deleted) and the change is one undoable change set.
+- D36 'Forget' deactivates (reversible, audited). Only `purge(confirm=True)` physically deletes; it writes an audit event with a row count and no content.
+- D37 Concurrent updates are serialised with a per-user advisory transaction lock; an optional `expected_head` rejects stale writes.
+- D38 A half-understood clause is refused, never partially applied (F004). Unknown job attributes under a hard preference -> VERIFY, not exclude.
