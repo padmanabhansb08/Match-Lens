@@ -17,6 +17,8 @@ from sqlalchemy.orm import Session
 from app.eligibility.engine import Candidate, EligibilityDecision, JobRequirements, Status, evaluate
 from app.embeddings.indexer import SECTION
 from app.embeddings.service import CachedEmbedder
+from app.memory import model as MM
+from app.memory.taxonomy import classify_families
 from app.models.tables import Job, JobEmbedding, JobSkill, JobSource, Skill
 from app.ranking import features as F
 from app.ranking.config import RankingConfig
@@ -50,6 +52,7 @@ class Result:
     recommended: list[Scored] = field(default_factory=list)
     verification: list[Scored] = field(default_factory=list)
     excluded_ineligible: list[tuple[str, EligibilityDecision]] = field(default_factory=list)
+    excluded_by_preferences: list[tuple[str, MM.Verdict]] = field(default_factory=list)
     funnel: Funnel = field(default_factory=Funnel)
     zero_match: ZeroMatch = ZeroMatch.NOT_ZERO
     latency_ms: float = 0.0
@@ -79,8 +82,16 @@ def _corpus_counts(s: Session, source: str, now: datetime) -> tuple[int, int, in
     return total, active, expired, dups, ((now - newest).total_seconds() / 86400 if newest else None)
 
 
+def job_attrs(job: Job, skills: tuple[set[str], set[str]] | None) -> MM.JobAttrs:
+    req, pref = skills or (set(), set())
+    names = sorted(req | pref)
+    return MM.JobAttrs(city=job.location, country=job.country, work_mode=job.remote_policy,
+                       families=classify_families(job.title, job.cleaned_description, names), skills=names)
+
+
 def recommend(s: Session, emb: CachedEmbedder, profile: RankingProfile, query: str, source: str,
-              config: RankingConfig | None = None, now: datetime | None = None) -> Result:
+              config: RankingConfig | None = None, now: datetime | None = None,
+              memory: list[MM.Pref] | None = None) -> Result:
     cfg, now = config or RankingConfig(), now or datetime.now(UTC)
     t0 = time.perf_counter()
     res = Result(config=cfg)
@@ -140,6 +151,22 @@ def recommend(s: Session, emb: CachedEmbedder, profile: RankingProfile, query: s
     jvec = _job_vectors(s, emb, ids)
     skills = _job_skill_sets(s, ids)
     rank_of = {e: i + 1 for i, e in enumerate(ranked)}
+
+    # 3b) the user's hard preferences (versioned memory). Eligibility already ran: this can only remove more.
+    if memory:
+        f.eligible_before_prefs = len(eligible)
+        kept_e: list[str] = []
+        for e in eligible:
+            v = MM.evaluate(memory, job_attrs(jobs[e], skills.get(jobs[e].id)), now)
+            if v.decision == "EXCLUDE":
+                f.preference_excluded += 1
+                res.excluded_by_preferences.append((e, v))
+            elif v.decision == "VERIFY":
+                f.needs_verification += 1
+                verify.append(e)
+            else:
+                kept_e.append(e)
+        eligible = kept_e
 
     def score(e: str) -> Scored:
         j = jobs[e]

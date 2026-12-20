@@ -31,6 +31,8 @@ class Funnel:
     ineligible: int = 0
     needs_verification: int = 0
     dismissed: int = 0
+    preference_excluded: int = 0        # removed by the user's hard preferences (after eligibility)
+    eligible_before_prefs: int = 0
     below_threshold: int = 0
     diversity_suppressed: int = 0
     recommended: int = 0
@@ -52,7 +54,7 @@ def classify(f: Funnel, min_corpus: int = 20, stale_after_days: float = 90.0,
         return ZeroMatch.STALE_DATA
     if f.corpus_active < min_corpus:
         return ZeroMatch.INSUFFICIENT_COVERAGE
-    if hard_prefs_excluded_all:
+    if hard_prefs_excluded_all or (f.eligible_before_prefs > 0 and f.preference_excluded == f.eligible_before_prefs):
         return ZeroMatch.PREFERENCES_TOO_RESTRICTIVE
     if f.retrieved == 0:
         return ZeroMatch.NO_RELEVANT_JOBS
