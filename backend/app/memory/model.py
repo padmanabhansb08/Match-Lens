@@ -320,3 +320,23 @@ def apply(prefs_in: list[Pref], intent: Intent, statement: str, now: datetime) -
 SKILL_FAMILY = {"react": "frontend", "typescript": "frontend", "javascript": "frontend", "next.js": "frontend",
                 "kotlin": "mobile", "swift": "mobile", "flutter": "mobile", "pandas": "data",
                 "pytorch": "ai", "django": "backend", "fastapi": "backend"}
+
+
+# ---- (de)serialisation of intents: used when an LLM proposes one and a human must confirm it ----------
+def intent_to_dict(i: Intent) -> dict:
+    from dataclasses import asdict
+    d = asdict(i)
+    d["type"] = type(i).__name__
+    if isinstance(d.get("expires_at"), datetime):
+        d["expires_at"] = d["expires_at"].isoformat()
+    return d
+
+
+def intent_from_dict(d: dict) -> Intent:
+    d = dict(d)
+    t = d.pop("type")
+    if t == "SetPref":
+        if d.get("expires_at"):
+            d["expires_at"] = datetime.fromisoformat(d["expires_at"])
+        return SetPref(**d)
+    return {"AllowLocation": AllowLocation, "AddException": AddException, "Remove": Remove}[t](**d)
