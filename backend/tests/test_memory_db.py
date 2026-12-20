@@ -163,3 +163,30 @@ def test_concurrent_updates_are_serialised_and_none_is_lost(user):
         assert vals == sorted(["ai", "backend", "mobile", "remote", "data", "general"])
         ids = [v.id for v in st.history(user)]
         assert len(ids) == 6 and ids == sorted(ids)
+
+
+def test_llm_hard_proposal_is_pending_until_the_user_confirms(user):
+    import json as _json
+
+    from app.llm.base import LLMResponse, ResilientProvider
+
+    class FakeLLM:
+        """TEST ONLY"""
+        name, model = "fake", "f"
+
+        def _call(self, req):
+            return LLMResponse(text=_json.dumps({"intents": [
+                {"type": "set", "kind": "exclude", "category": "role_family", "value": "frontend"}]}),
+                provider="fake", model="f")
+
+    s, st = store_session()
+    with s.begin():
+        r = st.apply_statement(user, "Frontend is a no-go for me.", NOW, provider=ResilientProvider(FakeLLM()))
+        assert r.change_set_id is None and st.active(user, NOW) == []          # nothing applied
+        assert len(r.pending_confirmation) == 1 and r.llm_used_for
+        clause, intent = r.pending_confirmation[0]
+        out = st.confirm_pending(user, clause, intent, NOW)                    # the user said yes
+        assert out.change_set_id
+        assert [(p.kind, p.value) for p in st.active(user, NOW)] == [("exclude", "frontend")]
+        assert st.undo_last(user)                                              # and it is undoable
+        assert st.active(user, NOW) == []
