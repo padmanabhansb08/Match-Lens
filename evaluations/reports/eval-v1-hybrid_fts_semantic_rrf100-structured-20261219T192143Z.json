@@ -1,0 +1,211 @@
+{
+ "config": {
+  "experiment_id": "eval-v1-hybrid_fts_semantic_rrf100-structured-20261219T192143Z",
+  "method": "hybrid_fts_semantic_rrf100",
+  "dataset": "synthetic-derived/v1",
+  "label_source": "derived (0 human-reviewed)",
+  "splits_scored": [
+   "dev",
+   "val"
+  ],
+  "test_split_used": false,
+  "top_k": 10,
+  "pool": "active & non-duplicate",
+  "query_set": "structured",
+  "reps_for_latency": 20,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2 (sentence-transformers==6.3.0)",
+  "embedding_dims": 384,
+  "rrf_k": 100,
+  "hybrid_depth": 50,
+  "reranker": null,
+  "ranking_weights": null,
+  "llm": null,
+  "random_seed": null,
+  "git_commit": null
+ },
+ "environment": {
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "pool_size": 118,
+  "note": "tiny corpus; latency is NOT representative of scale"
+ },
+ "metrics": {
+  "dev": {
+   "n_queries": 6,
+   "n_queries_without_relevant": 0,
+   "coverage": 1.0,
+   "results_for_unanswerable": 0,
+   "precision@1": 1.0,
+   "precision@5": 1.0,
+   "precision@10": 1.0,
+   "recall@5": 0.22191241993873576,
+   "recall@10": 0.4438248398774715,
+   "recall_ceiling@5": 0.22191241993873576,
+   "recall_ceiling@10": 0.4438248398774715,
+   "mrr": 1.0,
+   "ndcg@5": 1.0,
+   "ndcg@10": 1.0,
+   "hit_rate@5": 1.0,
+   "ineligible_rate@5": 0.23333333333333336,
+   "ineligible_rate@10": 0.3333333333333333
+  },
+  "val": {
+   "n_queries": 2,
+   "n_queries_without_relevant": 1,
+   "coverage": 1.0,
+   "results_for_unanswerable": 10,
+   "precision@1": 1.0,
+   "precision@5": 1.0,
+   "precision@10": 1.0,
+   "recall@5": 0.2,
+   "recall@10": 0.4,
+   "recall_ceiling@5": 0.2,
+   "recall_ceiling@10": 0.4,
+   "mrr": 1.0,
+   "ndcg@5": 1.0,
+   "ndcg@10": 1.0,
+   "hit_rate@5": 1.0,
+   "ineligible_rate@5": 0.5,
+   "ineligible_rate@10": 0.4
+  },
+  "all(dev+val)": {
+   "n_queries": 8,
+   "n_queries_without_relevant": 1,
+   "coverage": 1.0,
+   "results_for_unanswerable": 10,
+   "precision@1": 1.0,
+   "precision@5": 1.0,
+   "precision@10": 1.0,
+   "recall@5": 0.21878207423320206,
+   "recall@10": 0.4375641484664041,
+   "recall_ceiling@5": 0.21878207423320206,
+   "recall_ceiling@10": 0.4375641484664041,
+   "mrr": 1.0,
+   "ndcg@5": 1.0,
+   "ndcg@10": 1.0,
+   "hit_rate@5": 1.0,
+   "ineligible_rate@5": 0.3,
+   "ineligible_rate@10": 0.35
+  }
+ },
+ "latency": {
+  "n": 160.0,
+  "p50_ms": 46.97750002378598,
+  "p95_ms": 69.02860497357324,
+  "p99_ms": 106.78956904914224
+ },
+ "queries": {
+  "ai_2029#0": "AI engineering internship python llm rag pytorch",
+  "backend_2029#0": "backend engineering internship python sql postgresql docker fastapi",
+  "frontend_2028#0": "frontend engineering internship react typescript javascript next.js",
+  "mobile_2028#0": "mobile developer internship kotlin swift flutter git",
+  "data_2029#0": "data science internship python pandas sql machine learning",
+  "general_2029#0": "software engineering internship java git python",
+  "ai_remote_only_2029#0": "AI engineering internship python llm rag",
+  "embedded_hw_2029#0": "embedded systems firmware internship c rtos verilog"
+ },
+ "n_queries_per_split": {
+  "dev": 6,
+  "val": 2
+ },
+ "rankings": {
+  "ai_2029#0": [
+   "syn-0102",
+   "syn-0018",
+   "syn-0030",
+   "syn-0006",
+   "syn-0012",
+   "syn-0048",
+   "syn-0036",
+   "syn-0090",
+   "syn-0078",
+   "syn-0900"
+  ],
+  "backend_2029#0": [
+   "syn-0001",
+   "syn-0019",
+   "syn-0049",
+   "syn-0061",
+   "syn-0025",
+   "syn-0055",
+   "syn-0043",
+   "syn-0007",
+   "syn-0013",
+   "syn-0031"
+  ],
+  "frontend_2028#0": [
+   "syn-0008",
+   "syn-0014",
+   "syn-0026",
+   "syn-0080",
+   "syn-0044",
+   "syn-0074",
+   "syn-0098",
+   "syn-0056",
+   "syn-0002",
+   "syn-0020"
+  ],
+  "mobile_2028#0": [
+   "syn-0009",
+   "syn-0033",
+   "syn-0063",
+   "syn-0015",
+   "syn-0027",
+   "syn-0021",
+   "syn-0057",
+   "syn-0045",
+   "syn-0003",
+   "syn-0099"
+  ],
+  "data_2029#0": [
+   "syn-0052",
+   "syn-0046",
+   "syn-0070",
+   "syn-0016",
+   "syn-0058",
+   "syn-0004",
+   "syn-0034",
+   "syn-0094",
+   "syn-0010",
+   "syn-0064"
+  ],
+  "general_2029#0": [
+   "syn-0011",
+   "syn-0029",
+   "syn-0017",
+   "syn-0005",
+   "syn-0035",
+   "syn-0065",
+   "syn-0047",
+   "syn-0107",
+   "syn-0059",
+   "syn-0071"
+  ],
+  "ai_remote_only_2029#0": [
+   "syn-0102",
+   "syn-0012",
+   "syn-0030",
+   "syn-0006",
+   "syn-0018",
+   "syn-0078",
+   "syn-0048",
+   "syn-0900",
+   "syn-0036",
+   "syn-0024"
+  ],
+  "embedded_hw_2029#0": [
+   "syn-0000",
+   "syn-0048",
+   "syn-0018",
+   "syn-0023",
+   "syn-0071",
+   "syn-0025",
+   "syn-0024",
+   "syn-0006",
+   "syn-0011",
+   "syn-0001"
+  ]
+ },
+ "runtime_seconds": 8.056820699945092
+}
