@@ -1,0 +1,70 @@
+{
+ "config": {
+  "dataset": "synthetic-derived/v2",
+  "label_source": "derived",
+  "llm_provider": "none (template only)",
+  "adversarial_claims": "deliberately constructed mutations of valid claims",
+  "ranking_threshold": 0.5,
+  "test_split_used": false
+ },
+ "stats": {
+  "explanations": 184,
+  "claims": 961,
+  "rejected_valid_template_claims": 0,
+  "unknown_claims": 140,
+  "null_fields_expected": 140,
+  "null_fields_disclosed": 140,
+  "inconsistent": 0,
+  "fallback_ok": 184,
+  "empty_explanations": 0
+ },
+ "claims_by_section": {
+  "why_matches": 245,
+  "strengths": 330,
+  "uncertain": 148,
+  "requirements": 116,
+  "conflicts": 58,
+  "missing": 64
+ },
+ "validator_rejection_of_template_claims": 0.0,
+ "unknown_disclosure_rate": 1.0,
+ "consistency_rate": 1.0,
+ "adversarial_detection": {
+  "shifted_offsets": {
+   "n": 684,
+   "rejected": 684,
+   "rate": 1.0
+  },
+  "fabricated_excerpt": {
+   "n": 684,
+   "rejected": 684,
+   "rate": 1.0
+  },
+  "hiring_probability": {
+   "n": 961,
+   "rejected": 961,
+   "rate": 1.0
+  },
+  "flipped_requirement_level": {
+   "n": 394,
+   "rejected": 394,
+   "rate": 1.0
+  },
+  "invented_candidate_skill": {
+   "n": 330,
+   "rejected": 330,
+   "rate": 1.0
+  },
+  "wrong_candidate_value": {
+   "n": 116,
+   "rejected": 116,
+   "rate": 1.0
+  }
+ },
+ "latency_ms_generate_and_validate": {
+  "n": 184.0,
+  "p50_ms": 0.5471000331453979,
+  "p95_ms": 0.9344699152279644,
+  "p99_ms": 1.3411239476408807
+ }
+}
