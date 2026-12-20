@@ -1,0 +1,18 @@
+# Known limitations
+- Only the backend core (eligibility, RRF, BM25, metrics) exists; no DB, UI, ingestion, LLM, or evaluation data yet.
+- No performance or quality numbers have been measured.
+- Ingestion handles only CSV/JSON records. No URL fetching (SSRF guards not built), manual-paste endpoint, ATS feeds, or admin dashboard.
+- Rule extraction is English-only and regex-based; the synthetic set was written by the same author as the rules, so it flatters them.
+- Synthetic set has no candidate profiles or relevance labels yet.
+- Evaluation labels are derived from a rubric I wrote over generator ground truth; they are circular for plumbing/failure-mode tests and say nothing about real relevance. Human review pending.
+- Dataset splits are by profile only; the 121-job corpus is shared across splits.
+- Baseline benchmark saturates and is circular (labels follow role family, titles follow role family); 8 queries only; no significance testing; test split unused.
+- recall@10 targets are unreachable when >10 relevant jobs exist per query; need recall@k at larger k or a different recall definition.
+- v2 is less templated but still synthetic and written by the same author as rubric and queries: vocabulary leakage between texts and queries is likely. n=7/21 answerable queries; no significance tests.
+- Unjudged-doc guard lives in the baseline script only.
+- Embeddings are one vector per whole job (title + description); no responsibilities/requirements sections, no HNSW, no re-embed command. Jobs in the datasets are far shorter than real postings, so truncation behaviour (256-token limit) is untested.
+- Hybrid uses a fixed depth of 50 per ranker; a relevant job ranked lower than 50 by both is lost.
+- Semantic/hybrid comparisons rest on 21 natural queries without significance testing.
+- Ranking: skill-overlap feature and the label rubric share information (circular gain). Semantic features (project/interest) use uncalibrated cosine->[0,1] constants (0.15..0.65). Threshold 0.50 chosen on 6 dev profiles; may screen out jobs without a skills section. No transferable-skill/synonym matching, no persistent dismissed-job store, no hard-preference exclusion, no cross-encoder reranking.
+- Zero-match: STALE_DATA / INSUFFICIENT_COVERAGE / DATA_SOURCE_FAILURE / RETRIEVAL_FAILURE categories are unit-tested (pure + one monkeypatched failure) but never occurred in the evaluation; only NO_RELEVANT_JOBS was observed live. PREFERENCES_TOO_RESTRICTIVE needs a caller flag that nothing sets yet.
+- Explanations: only template text is exercised end-to-end; no real LLM provider is wired. The validator verifies evidence, not whether claim wording is entailed by it (F003). Explanations are not persisted or served by an API; there is no user-correction/report flow.
