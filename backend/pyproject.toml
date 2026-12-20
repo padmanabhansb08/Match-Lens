@@ -1,0 +1,25 @@
+[project]
+name = "matchlens-backend"
+version = "0.1.0"
+description = "MatchLens: explainable job/internship recommendation engine"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi==0.168.3", "uvicorn[standard]==0.58.0", "pydantic==2.14.4",
+  "pydantic-settings", "sqlalchemy[asyncio]==2.1.10", "alembic==1.20.1",
+  "asyncpg==0.32.0", "httpx==0.29.0",
+]
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "pytest-asyncio", "ruff==0.17.8", "mypy==2.5.0", "aiosqlite"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+strict = true
+plugins = ["pydantic.mypy"]
