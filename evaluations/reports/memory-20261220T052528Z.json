@@ -1,0 +1,426 @@
+{
+ "config": {
+  "scenarios": 54,
+  "authored_by": "AI assistant (synthetic scenarios, not user data)",
+  "llm": null,
+  "label_source": "author-intent (not human-reviewed)",
+  "python": "3.12.10"
+ },
+ "scenario_pass_rate": 1.0,
+ "final_state_exact_match_rate": 1.0,
+ "per_turn_outcome_accuracy": 1.0,
+ "preference_retention_rate": 1.0,
+ "retention_scenarios": 11,
+ "probe_verdict_accuracy": 1.0,
+ "probes": 20,
+ "contradiction_handling": {
+  "scenarios_with_conflict": 6,
+  "state_unchanged_or_as_expected": 6
+ },
+ "by_category": {
+  "basic": {
+   "n": 8,
+   "passed": 8
+  },
+  "conflict": {
+   "n": 8,
+   "passed": 8
+  },
+  "exception": {
+   "n": 8,
+   "passed": 8
+  },
+  "forget": {
+   "n": 7,
+   "passed": 7
+  },
+  "temporary": {
+   "n": 4,
+   "passed": 4
+  },
+  "retention": {
+   "n": 6,
+   "passed": 6
+  },
+  "unparsed": {
+   "n": 5,
+   "passed": 5
+  },
+  "multi": {
+   "n": 4,
+   "passed": 4
+  },
+  "undo": {
+   "n": 4,
+   "passed": 4
+  }
+ },
+ "failures": [],
+ "paraphrase_robustness": {
+  "n": 24,
+  "correct": 6,
+  "unparsed_or_unchanged": 18,
+  "WRONG_PARSE": 0,
+  "correct_rate": 0.25,
+  "wrong_parse_rate": 0.0,
+  "rows": [
+   {
+    "statement": "Remote only please.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Remote only please."
+    ]
+   },
+   {
+    "statement": "I'd like to work remotely.",
+    "verdict": "correct",
+    "unparsed": []
+   },
+   {
+    "statement": "No frontend work for me.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "No frontend work for me."
+    ]
+   },
+   {
+    "statement": "I'm not into front-end stuff anymore.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "I'm not into front-end stuff anymore."
+    ]
+   },
+   {
+    "statement": "Machine learning internships interest me.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Machine learning internships interest me."
+    ]
+   },
+   {
+    "statement": "Hybrid would be ideal.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Hybrid would be ideal."
+    ]
+   },
+   {
+    "statement": "I can't do on-site.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "I can't do on-site."
+    ]
+   },
+   {
+    "statement": "Bengaluru works for me if it's an AI role.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Bengaluru works for me if it's an AI role."
+    ]
+   },
+   {
+    "statement": "I'd relocate to Bengaluru for AI work.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "I'd relocate to Bengaluru for AI work."
+    ]
+   },
+   {
+    "statement": "Scrap the Bengaluru thing.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Scrap the Bengaluru thing."
+    ]
+   },
+   {
+    "statement": "Please stop showing me data science roles.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Please stop showing me data science roles."
+    ]
+   },
+   {
+    "statement": "I would love a backend position.",
+    "verdict": "correct",
+    "unparsed": []
+   },
+   {
+    "statement": "Mobile apps are what I want to build.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Mobile apps are what I want to build."
+    ]
+   },
+   {
+    "statement": "I'm flexible about work mode.",
+    "verdict": "correct",
+    "unparsed": [
+     "I'm flexible about work mode."
+    ]
+   },
+   {
+    "statement": "I do NOT want remote.",
+    "verdict": "correct",
+    "unparsed": []
+   },
+   {
+    "statement": "Never mind about AI.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Never mind about AI."
+    ]
+   },
+   {
+    "statement": "Only interested in remote or hybrid.",
+    "verdict": "correct",
+    "unparsed": [
+     "Only interested in remote or hybrid."
+    ]
+   },
+   {
+    "statement": "I prefer remote but hybrid is OK.",
+    "verdict": "correct",
+    "unparsed": [
+     "hybrid is OK."
+    ]
+   },
+   {
+    "statement": "Backend or AI roles please.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Backend or AI roles please."
+    ]
+   },
+   {
+    "statement": "Anything but frontend.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Anything",
+     "frontend."
+    ]
+   },
+   {
+    "statement": "I want AI roles, preferably in Bengaluru.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "I want AI roles, preferably in Bengaluru."
+    ]
+   },
+   {
+    "statement": "Just remote jobs.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Just remote jobs."
+    ]
+   },
+   {
+    "statement": "Remote work is a must for me.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "Remote work is a must for me."
+    ]
+   },
+   {
+    "statement": "I'm happy with AI or data roles.",
+    "verdict": "unparsed_or_unchanged",
+    "unparsed": [
+     "I'm happy with AI or data roles."
+    ]
+   }
+  ]
+ },
+ "taxonomy_v2": {
+  "n": 158,
+  "primary_family_accuracy": 0.930379746835443,
+  "any_overlap_rate": 0.9683544303797469,
+  "by_true_family": {
+   "ai": {
+    "n": 38,
+    "accuracy": 0.9210526315789473
+   },
+   "data": {
+    "n": 29,
+    "accuracy": 0.9655172413793104
+   },
+   "nontech": {
+    "n": 23,
+    "accuracy": 1.0
+   },
+   "frontend": {
+    "n": 26,
+    "accuracy": 0.8846153846153846
+   },
+   "mobile": {
+    "n": 10,
+    "accuracy": 1.0
+   },
+   "backend": {
+    "n": 18,
+    "accuracy": 0.7777777777777778
+   },
+   "general": {
+    "n": 14,
+    "accuracy": 1.0
+   }
+  },
+  "errors": [
+   {
+    "id": "v2-0008",
+    "title": "Web Developer Intern",
+    "truth": [
+     "frontend"
+    ],
+    "pred": [
+     "general"
+    ],
+    "tags": [
+     "style_para"
+    ]
+   },
+   {
+    "id": "v2-0033",
+    "title": "Data Analyst Intern",
+    "truth": [
+     "data",
+     "ai"
+    ],
+    "pred": [
+     "ai",
+     "data"
+    ],
+    "tags": [
+     "style_para"
+    ]
+   },
+   {
+    "id": "v2-0046",
+    "title": "Applied AI Intern",
+    "truth": [
+     "ai"
+    ],
+    "pred": [
+     "mobile",
+     "ai"
+    ],
+    "tags": [
+     "style_para"
+    ]
+   },
+   {
+    "id": "v2-0070",
+    "title": "Summer Engineering Intern",
+    "truth": [
+     "frontend",
+     "ai"
+    ],
+    "pred": [
+     "ai"
+    ],
+    "tags": [
+     "generic_title",
+     "style_plain"
+    ]
+   },
+   {
+    "id": "v2-0114",
+    "title": "Android Intern",
+    "truth": [
+     "frontend"
+    ],
+    "pred": [
+     "mobile",
+     "frontend"
+    ],
+    "tags": [
+     "misleading_title",
+     "style_para"
+    ]
+   },
+   {
+    "id": "v2-0117",
+    "title": "Engineering Trainee",
+    "truth": [
+     "backend"
+    ],
+    "pred": [
+     "general"
+    ],
+    "tags": [
+     "generic_title",
+     "style_para"
+    ]
+   },
+   {
+    "id": "v2-0137",
+    "title": "Summer Engineering Intern",
+    "truth": [
+     "backend",
+     "ai"
+    ],
+    "pred": [
+     "ai"
+    ],
+    "tags": [
+     "generic_title",
+     "style_para"
+    ]
+   },
+   {
+    "id": "v2-901",
+    "title": "Backend Engineering Intern",
+    "truth": [
+     "ai"
+    ],
+    "pred": [
+     "backend"
+    ],
+    "tags": [
+     "semantic_only",
+     "misleading_title"
+    ]
+   },
+   {
+    "id": "v2-904",
+    "title": "Backend Engineering Intern",
+    "truth": [
+     "backend"
+    ],
+    "pred": [
+     "general"
+    ],
+    "tags": [
+     "contradictory"
+    ]
+   },
+   {
+    "id": "v2-906",
+    "title": "Backend Engineering Intern",
+    "truth": [
+     "backend"
+    ],
+    "pred": [
+     "general"
+    ],
+    "tags": [
+     "up_to_pay"
+    ]
+   },
+   {
+    "id": "v2-907",
+    "title": "Frontend Engineering Intern",
+    "truth": [
+     "ai",
+     "frontend"
+    ],
+    "pred": [
+     "frontend",
+     "ai"
+    ],
+    "tags": [
+     "ai_react"
+    ]
+   }
+  ],
+  "n_errors": 11
+ }
+}
