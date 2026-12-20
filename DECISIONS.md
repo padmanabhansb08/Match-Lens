@@ -1,0 +1,34 @@
+# DECISIONS
+- D1 Modular monolith (FastAPI) — no microservices until a measured need.
+- D2 Eligibility is pure Python, separate from ranking and the LLM. Unknown -> NEEDS_VERIFICATION, never False.
+- D3 Low-confidence (<0.6) extraction cannot reject a job; it downgrades to NEEDS_VERIFICATION.
+- D4 Missing mandatory skill -> NEEDS_VERIFICATION (profiles are incomplete records), not INELIGIBLE.
+- D5 RRF over ranks (k=60 default, configurable) to avoid normalising BM25 vs cosine scores.
+- D6 In-memory BM25 is an offline baseline only; PostgreSQL FTS results will be reported separately.
+- D7 Schema: real columns for structured job fields; JSONB only for evidence maps, feature breakdowns, experiment configs. Full-text vector is a generated stored column (title weight A, description B) with a GIN index.
+- D8 pgvector `vector(384)` per (job, section, model, version) so models can be swapped/re-embedded; HNSW deferred until benchmarked.
+- D9 Alembic uses a sync psycopg2 URL; app uses asyncpg.
+- D10 Identity on import: a record with an external_id is identified by (source, external_id) only; URL/content-hash matching is a fallback for id-less rows. Same text under a new id = linked duplicate (duplicate_of_id), never deleted or silently merged.
+- D11 Same company+title+location with different text is reported as a duplicate *candidate*, not merged.
+- D12 Fixed compensation only; 'up to', ranges, incentives are left NULL. Skills count as required/preferred only inside an explicit section; mentions elsewhere are ignored.
+- D13 Tests run against a separate `matchlens_test` database so loading dev data cannot break them.
+- D14 Labels carry label_source; 'derived' != human. Splits by profile (6/2/2); the zero-match profile (embedded_hw) lives in val, the 2027-US profile in test.
+- D15 `_ok` obeys the same confidence floor as `_conflict`: unreliable extraction can neither reject nor clear a job.
+- D16 Eval pool = active, non-duplicate jobs. Zero-relevant queries are excluded from recall/MRR/NDCG/P means and reported separately (results_for_unanswerable). Test split is never read by baseline scripts.
+- D17 Two query sets (structured, natural) so lexical overlap with titles cannot be the only thing measured.
+- D18 Evaluate methods on v2; v1 kept as a regression/sanity set. Hybrid jobs: main family counts fully, second family one level lower. Non-technical distractors that use AI buzzwords can never be relevant.
+- D19 Retrieving an unjudged document aborts the run (pool and labels must be the same set).
+- D20 Embeddings stored in pgvector keyed by (job, section, model, version) with the job content_hash, so edits and model swaps are detected and only the stale rows are recomputed.
+- D21 Vectors are L2-normalised; cosine distance via `<=>`; exact scan until a benchmark justifies HNSW.
+- D22 HashingEmbedder exists for fast tests only and is named so it cannot be mistaken for a real model; the eval script only uses the sentence-transformers embedder.
+- D23 Latency is measured on the cold path (query embedding included); the LRU cache is for serving, not for benchmark numbers.
+- D24 Missing-data policy: an unknown feature contributes 0 (a lower bound), never a neutral/average value; `coverage` reports the weight share backed by data. Cost: jobs with little stated info rank lower than equally-good fully described ones.
+- D25 Cosine->[0,1] uses linear clip between 0.15 and 0.65. These are uncalibrated defaults for MiniLM, not tuned.
+- D26 The mandatory-skill gate (missing mandatory skill -> verification) is OFF by default in the pipeline: skills affect the score instead, because profiles are incomplete records and the gate would flood the queue. Engine rule still exists and is configurable.
+- D27 Ineligible jobs are removed before scoring; an assert at the end of `recommend` guards the invariant that the final list only contains ELIGIBLE decisions.
+- D28 Threshold is selected on dev only, with an abstention-aware F1; val/test are never used to choose it. Retrieval failures are classified before content outcomes so they are never reported as 'no match'.
+- D29 Company diversity: max 2 results per company in the final list (configurable).
+- D30 Claims carry verbatim excerpts with character offsets into `title + cleaned description`; the validator re-slices the stored text, so quotes cannot be invented. Structured fields (location) use offset -1 and are compared to the stored column.
+- D31 'Unknown' is a first-class claim (`absent_field`), verified as an absence against the job record - never silently dropped or inferred.
+- D32 Template output goes through the same validator as LLM output; any rejection of a template claim is treated as a generator bug.
+- D33 Hiring-probability / guarantee wording is rejected for every source, including excerpts that are real text.
