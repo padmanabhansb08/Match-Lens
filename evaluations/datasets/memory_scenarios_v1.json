@@ -1,0 +1,1953 @@
+{
+ "authored_by": "AI assistant (synthetic scenarios, not user data)",
+ "version": "v1",
+ "scenarios": [
+  {
+   "id": "M01",
+   "category": "basic",
+   "description": "hard remote",
+   "statements": [
+    "I only want remote internships."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [
+    {
+     "expect": "INCLUDE",
+     "work_mode": "remote",
+     "city": null,
+     "country": null,
+     "families": [
+      "ai"
+     ],
+     "skills": [],
+     "at_days": 0
+    },
+    {
+     "expect": "EXCLUDE",
+     "work_mode": "onsite",
+     "city": null,
+     "country": null,
+     "families": [
+      "ai"
+     ],
+     "skills": [],
+     "at_days": 0
+    },
+    {
+     "expect": "VERIFY",
+     "work_mode": null,
+     "city": null,
+     "country": null,
+     "families": [],
+     "skills": [],
+     "at_days": 0
+    }
+   ],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M02",
+   "category": "basic",
+   "description": "soft hybrid",
+   "statements": [
+    "I prefer hybrid roles."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "work_mode",
+     "hybrid",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M03",
+   "category": "basic",
+   "description": "prefer AI",
+   "statements": [
+    "I want AI roles."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M04",
+   "category": "basic",
+   "description": "prefer backend",
+   "statements": [
+    "I am interested in backend internships."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "role_family",
+     "backend",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M05",
+   "category": "basic",
+   "description": "exclude mobile",
+   "statements": [
+    "I don't want mobile roles."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [
+    {
+     "expect": "EXCLUDE",
+     "work_mode": "remote",
+     "city": null,
+     "country": null,
+     "families": [
+      "mobile"
+     ],
+     "skills": [],
+     "at_days": 0
+    },
+    {
+     "expect": "INCLUDE",
+     "work_mode": "remote",
+     "city": null,
+     "country": null,
+     "families": [
+      "ai"
+     ],
+     "skills": [],
+     "at_days": 0
+    }
+   ],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M06",
+   "category": "basic",
+   "description": "hard onsite",
+   "statements": [
+    "I only want on-site roles."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "onsite",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M07",
+   "category": "basic",
+   "description": "hard onsite alias",
+   "statements": [
+    "I only want in-office internships."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "onsite",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M08",
+   "category": "basic",
+   "description": "prefer a city",
+   "statements": [
+    "I prefer Hyderabad."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "location",
+     "Hyderabad",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M09",
+   "category": "conflict",
+   "description": "contradictory hard modes without cue -> ask",
+   "statements": [
+    "I only want remote roles.",
+    "I only want hybrid roles."
+   ],
+   "outcomes": [
+    "applied",
+    "conflict"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "retain": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M10",
+   "category": "conflict",
+   "description": "contradictory hard modes with 'actually' -> replace",
+   "statements": [
+    "I only want remote roles.",
+    "Actually, I only want hybrid roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "hybrid",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M11",
+   "category": "conflict",
+   "description": "prefer then exclude same family without cue -> ask",
+   "statements": [
+    "I want frontend roles.",
+    "I don't want frontend roles."
+   ],
+   "outcomes": [
+    "applied",
+    "conflict"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "role_family",
+     "frontend",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M12",
+   "category": "conflict",
+   "description": "'no longer want' replaces earlier interest",
+   "statements": [
+    "I want frontend roles.",
+    "I no longer want frontend roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "exclude",
+     "role_family",
+     "frontend",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M13",
+   "category": "conflict",
+   "description": "exclude then prefer without cue -> ask",
+   "statements": [
+    "I don't want frontend roles.",
+    "I want frontend roles."
+   ],
+   "outcomes": [
+    "applied",
+    "conflict"
+   ],
+   "final_live": [
+    [
+     "exclude",
+     "role_family",
+     "frontend",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M14",
+   "category": "conflict",
+   "description": "exclude then prefer with 'actually' -> replace",
+   "statements": [
+    "I don't want frontend roles.",
+    "Actually, I want frontend roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "role_family",
+     "frontend",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M15",
+   "category": "conflict",
+   "description": "two soft modes coexist",
+   "statements": [
+    "I prefer remote work.",
+    "I prefer hybrid work."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "work_mode",
+     "hybrid",
+     []
+    ],
+    [
+     "prefer",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M16",
+   "category": "conflict",
+   "description": "repeating a statement is a no-op",
+   "statements": [
+    "I only want remote roles.",
+    "I only want remote roles."
+   ],
+   "outcomes": [
+    "applied",
+    "noop"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M17",
+   "category": "exception",
+   "description": "Bengaluru exception for AI under remote-only",
+   "statements": [
+    "I only want remote internships.",
+    "Actually, Bengaluru is fine for AI roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ],
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ]
+   ],
+   "retain": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "probes": [
+    {
+     "expect": "INCLUDE",
+     "work_mode": "onsite",
+     "city": "Bengaluru",
+     "country": "IN",
+     "families": [
+      "ai"
+     ],
+     "skills": [],
+     "at_days": 0
+    },
+    {
+     "expect": "EXCLUDE",
+     "work_mode": "onsite",
+     "city": "Bengaluru",
+     "country": "IN",
+     "families": [
+      "frontend"
+     ],
+     "skills": [],
+     "at_days": 0
+    },
+    {
+     "expect": "EXCLUDE",
+     "work_mode": "onsite",
+     "city": "Pune",
+     "country": "IN",
+     "families": [
+      "ai"
+     ],
+     "skills": [],
+     "at_days": 0
+    },
+    {
+     "expect": "INCLUDE",
+     "work_mode": "remote",
+     "city": null,
+     "country": null,
+     "families": [
+      "frontend"
+     ],
+     "skills": [],
+     "at_days": 0
+    }
+   ],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M18",
+   "category": "exception",
+   "description": "relocation without family scope",
+   "statements": [
+    "I only want remote roles.",
+    "I can relocate to Bengaluru."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ]
+     ]
+    ]
+   ],
+   "retain": [],
+   "probes": [
+    {
+     "expect": "INCLUDE",
+     "work_mode": "onsite",
+     "city": "Bengaluru",
+     "country": "IN",
+     "families": [
+      "backend"
+     ],
+     "skills": [],
+     "at_days": 0
+    },
+    {
+     "expect": "EXCLUDE",
+     "work_mode": "onsite",
+     "city": "Pune",
+     "country": "IN",
+     "families": [
+      "backend"
+     ],
+     "skills": [],
+     "at_days": 0
+    }
+   ],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M19",
+   "category": "exception",
+   "description": "no remote rule -> conditional location preference",
+   "statements": [
+    "Bengaluru is fine for AI roles."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "location",
+     "Bengaluru",
+     [
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M20",
+   "category": "exception",
+   "description": "duplicate exception is a no-op",
+   "statements": [
+    "I only want remote roles.",
+    "Bengaluru is fine for AI roles.",
+    "Bengaluru is fine for AI roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "noop"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ],
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M21",
+   "category": "exception",
+   "description": "React-if-AI exception to a frontend exclusion",
+   "statements": [
+    "I no longer want frontend roles.",
+    "Keep React roles if they involve AI."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "exclude",
+     "role_family",
+     "frontend",
+     []
+    ],
+    [
+     "exception",
+     "role_family",
+     "frontend",
+     [
+      [
+       "role_family",
+       "ai"
+      ],
+      [
+       "skill",
+       "react"
+      ]
+     ]
+    ]
+   ],
+   "retain": [],
+   "probes": [
+    {
+     "expect": "INCLUDE",
+     "work_mode": "remote",
+     "city": null,
+     "country": null,
+     "families": [
+      "ai",
+      "frontend"
+     ],
+     "skills": [
+      "react"
+     ],
+     "at_days": 0
+    },
+    {
+     "expect": "EXCLUDE",
+     "work_mode": "remote",
+     "city": null,
+     "country": null,
+     "families": [
+      "frontend"
+     ],
+     "skills": [
+      "react"
+     ],
+     "at_days": 0
+    },
+    {
+     "expect": "EXCLUDE",
+     "work_mode": "remote",
+     "city": null,
+     "country": null,
+     "families": [
+      "frontend"
+     ],
+     "skills": [
+      "typescript"
+     ],
+     "at_days": 0
+    }
+   ],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M22",
+   "category": "exception",
+   "description": "exception with nothing to relax is not invented",
+   "statements": [
+    "Keep React roles if they involve AI."
+   ],
+   "outcomes": [
+    "noop"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M23",
+   "category": "exception",
+   "description": "two independent exceptions",
+   "statements": [
+    "I only want remote roles.",
+    "Bengaluru is fine for AI roles.",
+    "Pune is fine for data roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ],
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Pune"
+      ],
+      [
+       "role_family",
+       "data"
+      ]
+     ]
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M24",
+   "category": "exception",
+   "description": "skill hint picks the right exclusion",
+   "statements": [
+    "I don't want frontend roles.",
+    "I don't want mobile roles.",
+    "Keep Kotlin roles if they involve AI."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "exclude",
+     "role_family",
+     "frontend",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ],
+    [
+     "exception",
+     "role_family",
+     "mobile",
+     [
+      [
+       "role_family",
+       "ai"
+      ],
+      [
+       "skill",
+       "kotlin"
+      ]
+     ]
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M25",
+   "category": "forget",
+   "description": "forget the Bengaluru exception keeps the rest",
+   "statements": [
+    "I only want remote roles.",
+    "Bengaluru is fine for AI roles.",
+    "Forget the Bengaluru exception."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "retain": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "probes": [
+    {
+     "expect": "EXCLUDE",
+     "work_mode": "onsite",
+     "city": "Bengaluru",
+     "country": "IN",
+     "families": [
+      "ai"
+     ],
+     "skills": [],
+     "at_days": 0
+    }
+   ],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M26",
+   "category": "forget",
+   "description": "forgetting the rule retires its exceptions",
+   "statements": [
+    "I only want remote roles.",
+    "Bengaluru is fine for AI roles.",
+    "Forget my remote preference."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [
+    {
+     "expect": "INCLUDE",
+     "work_mode": "onsite",
+     "city": "Pune",
+     "country": "IN",
+     "families": [
+      "ai"
+     ],
+     "skills": [],
+     "at_days": 0
+    }
+   ],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M27",
+   "category": "forget",
+   "description": "forget a family preference",
+   "statements": [
+    "I want AI roles.",
+    "Forget my AI preference."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M28",
+   "category": "forget",
+   "description": "forget a city preference",
+   "statements": [
+    "I prefer Pune.",
+    "Forget the Pune preference."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M29",
+   "category": "forget",
+   "description": "forget something that does not exist",
+   "statements": [
+    "Forget the Chennai exception."
+   ],
+   "outcomes": [
+    "noop"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M30",
+   "category": "forget",
+   "description": "forget one of two exceptions",
+   "statements": [
+    "I only want remote roles.",
+    "Bengaluru is fine for AI roles.",
+    "Pune is fine for data roles.",
+    "Forget the Pune exception."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ],
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ]
+   ],
+   "retain": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ],
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ]
+   ],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M31",
+   "category": "forget",
+   "description": "forget an exclusion retires its React exception",
+   "statements": [
+    "I no longer want frontend roles.",
+    "Keep React roles if they involve AI.",
+    "Forget my frontend exclusion."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M32",
+   "category": "temporary",
+   "description": "two-week remote-only is live now",
+   "statements": [
+    "For the next 2 weeks I only want remote roles."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [
+    {
+     "expect": "EXCLUDE",
+     "work_mode": "onsite",
+     "city": null,
+     "country": null,
+     "families": [
+      "ai"
+     ],
+     "skills": [],
+     "at_days": 0
+    },
+    {
+     "expect": "INCLUDE",
+     "work_mode": "onsite",
+     "city": null,
+     "country": null,
+     "families": [
+      "ai"
+     ],
+     "skills": [],
+     "at_days": 15
+    }
+   ],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M33",
+   "category": "temporary",
+   "description": "two-week remote-only has expired later",
+   "statements": [
+    "For the next 2 weeks I only want remote roles."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 15
+  },
+  {
+   "id": "M34",
+   "category": "temporary",
+   "description": "temporary exclusion keeps permanent preference",
+   "statements": [
+    "I want AI roles.",
+    "For the next 1 month I don't want data roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "data",
+     []
+    ]
+   ],
+   "retain": [
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ]
+   ],
+   "probes": [
+    {
+     "expect": "EXCLUDE",
+     "work_mode": "remote",
+     "city": null,
+     "country": null,
+     "families": [
+      "data"
+     ],
+     "skills": [],
+     "at_days": 0
+    },
+    {
+     "expect": "INCLUDE",
+     "work_mode": "remote",
+     "city": null,
+     "country": null,
+     "families": [
+      "data"
+     ],
+     "skills": [],
+     "at_days": 31
+    }
+   ],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M35",
+   "category": "temporary",
+   "description": "temporary preference still conflicts without cue",
+   "statements": [
+    "I only want remote roles.",
+    "For the next 3 days I only want hybrid roles."
+   ],
+   "outcomes": [
+    "applied",
+    "conflict"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M36",
+   "category": "retention",
+   "description": "replacing the work mode keeps role preferences",
+   "statements": [
+    "I only want remote roles.",
+    "I want AI roles.",
+    "I don't want mobile roles.",
+    "Actually, I only want hybrid roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "hybrid",
+     []
+    ],
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "retain": [
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M37",
+   "category": "retention",
+   "description": "adding an exception keeps everything",
+   "statements": [
+    "I only want remote roles.",
+    "I want AI roles.",
+    "I don't want mobile roles.",
+    "Bengaluru is fine for AI roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ],
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ]
+   ],
+   "retain": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M38",
+   "category": "retention",
+   "description": "forgetting the AI preference keeps the rest",
+   "statements": [
+    "I only want remote roles.",
+    "I want AI roles.",
+    "I don't want mobile roles.",
+    "Forget my AI preference."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "retain": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M39",
+   "category": "retention",
+   "description": "a conflicting statement changes nothing",
+   "statements": [
+    "I only want remote roles.",
+    "I want AI roles.",
+    "I don't want mobile roles.",
+    "I only want onsite roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied",
+    "conflict"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "retain": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M40",
+   "category": "retention",
+   "description": "an unparseable statement changes nothing",
+   "statements": [
+    "I only want remote roles.",
+    "I want AI roles.",
+    "I don't want mobile roles.",
+    "I love long walks on the beach."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied",
+    "unparsed"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "retain": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M41",
+   "category": "retention",
+   "description": "a no-op statement changes nothing",
+   "statements": [
+    "I only want remote roles.",
+    "I want AI roles.",
+    "I don't want mobile roles.",
+    "I want AI roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied",
+    "noop"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "retain": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M42",
+   "category": "unparsed",
+   "description": "not a preference: The weather is nice today.",
+   "statements": [
+    "The weather is nice today."
+   ],
+   "outcomes": [
+    "unparsed"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M43",
+   "category": "unparsed",
+   "description": "not a preference: Maybe something with computers?",
+   "statements": [
+    "Maybe something with computers?"
+   ],
+   "outcomes": [
+    "unparsed"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M44",
+   "category": "unparsed",
+   "description": "not a preference: I want a good work-life balance.",
+   "statements": [
+    "I want a good work-life balance."
+   ],
+   "outcomes": [
+    "unparsed"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M45",
+   "category": "unparsed",
+   "description": "not a preference: I like pizza.",
+   "statements": [
+    "I like pizza."
+   ],
+   "outcomes": [
+    "unparsed"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M46",
+   "category": "unparsed",
+   "description": "not a preference: Remote.",
+   "statements": [
+    "Remote."
+   ],
+   "outcomes": [
+    "unparsed"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M47",
+   "category": "multi",
+   "description": "soft remote + relocation",
+   "statements": [
+    "I prefer remote work but can relocate to Bengaluru."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "prefer",
+     "location",
+     "Bengaluru",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M48",
+   "category": "multi",
+   "description": "hard remote + family-scoped exception in one sentence",
+   "statements": [
+    "I only want remote roles but Bengaluru is fine for AI roles."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ],
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M49",
+   "category": "multi",
+   "description": "two sentences",
+   "statements": [
+    "I want AI roles. I don't want mobile roles."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M50",
+   "category": "multi",
+   "description": "'also' clause",
+   "statements": [
+    "I want AI roles. Also, I don't want mobile roles."
+   ],
+   "outcomes": [
+    "applied"
+   ],
+   "final_live": [
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "exclude",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": null,
+   "final_at_days": 0
+  },
+  {
+   "id": "M51",
+   "category": "undo",
+   "description": "undo an added exception",
+   "statements": [
+    "I only want remote roles.",
+    "Bengaluru is fine for AI roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ],
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "final_at_days": 0
+  },
+  {
+   "id": "M52",
+   "category": "undo",
+   "description": "undo a replacement restores the old rule",
+   "statements": [
+    "I only want remote roles.",
+    "Bengaluru is fine for AI roles.",
+    "Actually, I only want hybrid roles."
+   ],
+   "outcomes": [
+    "applied",
+    "applied",
+    "applied"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "hybrid",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ],
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ]
+   ],
+   "final_at_days": 0
+  },
+  {
+   "id": "M53",
+   "category": "undo",
+   "description": "undo a forget restores the preference",
+   "statements": [
+    "I want AI roles.",
+    "Forget my AI preference."
+   ],
+   "outcomes": [
+    "applied",
+    "applied"
+   ],
+   "final_live": [],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": [
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ]
+   ],
+   "final_at_days": 0
+  },
+  {
+   "id": "M54",
+   "category": "undo",
+   "description": "undo skips a conflicted turn (it changed nothing) and reverses the last real change",
+   "statements": [
+    "I only want remote roles.",
+    "I only want hybrid roles."
+   ],
+   "outcomes": [
+    "applied",
+    "conflict"
+   ],
+   "final_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ],
+   "retain": [],
+   "probes": [],
+   "undo_last_turn_expect": [],
+   "final_at_days": 0
+  }
+ ]
+}

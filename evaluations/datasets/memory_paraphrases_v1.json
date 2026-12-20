@@ -1,0 +1,333 @@
+{
+ "authored_by": "AI assistant (synthetic); written to avoid the parser's own patterns",
+ "items": [
+  {
+   "prior": [],
+   "statement": "Remote only please.",
+   "expected_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "I'd like to work remotely.",
+   "expected_live": [
+    [
+     "prefer",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "No frontend work for me.",
+   "expected_live": [
+    [
+     "exclude",
+     "role_family",
+     "frontend",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [
+    "I want frontend roles."
+   ],
+   "statement": "I'm not into front-end stuff anymore.",
+   "expected_live": [
+    [
+     "exclude",
+     "role_family",
+     "frontend",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "Machine learning internships interest me.",
+   "expected_live": [
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "Hybrid would be ideal.",
+   "expected_live": [
+    [
+     "prefer",
+     "work_mode",
+     "hybrid",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "I can't do on-site.",
+   "expected_live": [
+    [
+     "avoid",
+     "work_mode",
+     "onsite",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [
+    "I only want remote roles."
+   ],
+   "statement": "Bengaluru works for me if it's an AI role.",
+   "expected_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ],
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "prior": [
+    "I only want remote roles."
+   ],
+   "statement": "I'd relocate to Bengaluru for AI work.",
+   "expected_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ],
+    [
+     "exception",
+     "work_mode",
+     "remote",
+     [
+      [
+       "location",
+       "Bengaluru"
+      ],
+      [
+       "role_family",
+       "ai"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "prior": [
+    "I only want remote roles.",
+    "Bengaluru is fine for AI roles."
+   ],
+   "statement": "Scrap the Bengaluru thing.",
+   "expected_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "Please stop showing me data science roles.",
+   "expected_live": [
+    [
+     "exclude",
+     "role_family",
+     "data",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "I would love a backend position.",
+   "expected_live": [
+    [
+     "prefer",
+     "role_family",
+     "backend",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "Mobile apps are what I want to build.",
+   "expected_live": [
+    [
+     "prefer",
+     "role_family",
+     "mobile",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "I'm flexible about work mode.",
+   "expected_live": null
+  },
+  {
+   "prior": [],
+   "statement": "I do NOT want remote.",
+   "expected_live": [
+    [
+     "avoid",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [
+    "I want AI roles."
+   ],
+   "statement": "Never mind about AI.",
+   "expected_live": []
+  },
+  {
+   "prior": [],
+   "statement": "Only interested in remote or hybrid.",
+   "expected_live": null
+  },
+  {
+   "prior": [
+    "I only want remote roles."
+   ],
+   "statement": "I prefer remote but hybrid is OK.",
+   "expected_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "Backend or AI roles please.",
+   "expected_live": [
+    [
+     "prefer",
+     "role_family",
+     "backend",
+     []
+    ],
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "Anything but frontend.",
+   "expected_live": [
+    [
+     "exclude",
+     "role_family",
+     "frontend",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "I want AI roles, preferably in Bengaluru.",
+   "expected_live": [
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "prefer",
+     "location",
+     "Bengaluru",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "Just remote jobs.",
+   "expected_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "Remote work is a must for me.",
+   "expected_live": [
+    [
+     "require",
+     "work_mode",
+     "remote",
+     []
+    ]
+   ]
+  },
+  {
+   "prior": [],
+   "statement": "I'm happy with AI or data roles.",
+   "expected_live": [
+    [
+     "prefer",
+     "role_family",
+     "ai",
+     []
+    ],
+    [
+     "prefer",
+     "role_family",
+     "data",
+     []
+    ]
+   ]
+  }
+ ]
+}
