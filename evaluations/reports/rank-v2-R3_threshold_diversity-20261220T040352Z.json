@@ -1,0 +1,338 @@
+{
+ "config": {
+  "experiment_id": "rank-v2-R3_threshold_diversity-20261220T040352Z",
+  "stage": "R3_threshold_diversity",
+  "dataset": "synthetic-derived/v2",
+  "label_source": "derived (0 human-reviewed)",
+  "test_split_used": false,
+  "queries": "natural x3 per profile",
+  "retrieval": "hybrid FTS+semantic RRF",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2 (sentence-transformers==6.3.0)",
+  "embedding_dims": 384,
+  "ranking": {
+   "weights": {
+    "technical": 0.3,
+    "project": 0.2,
+    "interest": 0.2,
+    "work_preference": 0.15,
+    "location": 0.1,
+    "freshness": 0.05
+   },
+   "rank_by": "features",
+   "threshold": 0.5,
+   "top_n": 10,
+   "max_per_company": 2,
+   "retrieval_depth": 50,
+   "max_retrieval_depth": 200,
+   "min_eligible_pool": 15,
+   "rrf_k": 60,
+   "freshness_half_life_days": 60.0,
+   "sim_lo": 0.15,
+   "sim_hi": 0.65,
+   "mandatory_skill_gate": false
+  },
+  "threshold_selected_on": "dev only (abstention-aware F1)"
+ },
+ "environment": {
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2 (sentence-transformers==6.3.0)",
+  "dims": 384
+ },
+ "metrics": {
+  "dev": {
+   "n_queries": 18,
+   "n_queries_without_relevant": 0,
+   "coverage": 1.0,
+   "results_for_unanswerable": 0,
+   "precision@1": 1.0,
+   "precision@5": 0.7555555555555555,
+   "precision@10": 0.6277777777777778,
+   "recall@5": 0.420995670995671,
+   "recall@10": 0.5671717171717172,
+   "recall_ceiling@5": 0.49242424242424243,
+   "recall_ceiling@10": 0.7467532467532467,
+   "mrr": 1.0,
+   "ndcg@5": 0.7637512912199313,
+   "ndcg@10": 0.7503143552533641,
+   "hit_rate@5": 1.0,
+   "ineligible_rate@5": 0.0,
+   "ineligible_rate@10": 0.0,
+   "hard_violation_rate": 0.0,
+   "correct_abstention_rate": null,
+   "false_abstention_rate": 0.0,
+   "mean_list_length": 7.388888888888889
+  },
+  "val": {
+   "n_queries": 6,
+   "n_queries_without_relevant": 3,
+   "coverage": 0.5,
+   "results_for_unanswerable": 0,
+   "precision@1": 1.0,
+   "precision@5": 1.0,
+   "precision@10": 0.6333333333333333,
+   "recall@5": 0.5555555555555556,
+   "recall@10": 0.7037037037037037,
+   "recall_ceiling@5": 0.5555555555555556,
+   "recall_ceiling@10": 1.0,
+   "mrr": 1.0,
+   "ndcg@5": 0.7767095491052891,
+   "ndcg@10": 0.7122474223035695,
+   "hit_rate@5": 1.0,
+   "ineligible_rate@5": 0.0,
+   "ineligible_rate@10": 0.0,
+   "hard_violation_rate": 0.0,
+   "correct_abstention_rate": 1.0,
+   "false_abstention_rate": 0.0,
+   "mean_list_length": 3.1666666666666665
+  },
+  "all": {
+   "n_queries": 24,
+   "n_queries_without_relevant": 3,
+   "coverage": 0.875,
+   "results_for_unanswerable": 0,
+   "precision@1": 1.0,
+   "precision@5": 0.7904761904761906,
+   "precision@10": 0.6285714285714286,
+   "recall@5": 0.4402185116470831,
+   "recall@10": 0.5866762866762867,
+   "recall_ceiling@5": 0.5014430014430015,
+   "recall_ceiling@10": 0.7829313543599258,
+   "mrr": 1.0,
+   "ndcg@5": 0.7656024709178397,
+   "ndcg@10": 0.744876221974822,
+   "hit_rate@5": 1.0,
+   "ineligible_rate@5": 0.0,
+   "ineligible_rate@10": 0.0,
+   "hard_violation_rate": 0.0,
+   "correct_abstention_rate": 1.0,
+   "false_abstention_rate": 0.0,
+   "mean_list_length": 6.333333333333333
+  }
+ },
+ "latency": {
+  "n": 24.0,
+  "p50_ms": 242.8026999696158,
+  "p95_ms": 400.0788249424659,
+  "p99_ms": 567.149792005075
+ },
+ "verification_queue": {
+  "queries_with_verification_items": 3,
+  "verification_items_total": 32,
+  "verification_items_labelled_verify": 32,
+  "zero_match_categories": {
+   "NO_RELEVANT_JOBS": 3
+  },
+  "empty_list_categories_by_profile": {
+   "embedded_hw_2029": "NO_RELEVANT_JOBS"
+  },
+  "mean_weight_coverage_of_recommended": 0.9802631578947368,
+  "share_recommended_with_unknown_feature": {
+   "technical": 0.0,
+   "project": 0.0,
+   "interest": 0.0,
+   "work_preference": 0.132,
+   "location": 0.0,
+   "freshness": 0.0
+  }
+ },
+ "rankings": {
+  "ai_2029#0": [
+   "v2-0051",
+   "v2-0076",
+   "v2-0095",
+   "v2-0068",
+   "v2-0037",
+   "v2-902",
+   "v2-0122",
+   "v2-0046",
+   "v2-0125",
+   "v2-0010"
+  ],
+  "ai_2029#1": [
+   "v2-0051",
+   "v2-0076",
+   "v2-0095",
+   "v2-0068",
+   "v2-0143",
+   "v2-0037",
+   "v2-0122",
+   "v2-0046",
+   "v2-0125",
+   "v2-0010"
+  ],
+  "ai_2029#2": [
+   "v2-0051",
+   "v2-0076",
+   "v2-0095",
+   "v2-0068",
+   "v2-0143",
+   "v2-0037",
+   "v2-902",
+   "v2-0046",
+   "v2-0125",
+   "v2-0010"
+  ],
+  "backend_2029#0": [
+   "v2-0124",
+   "v2-0048",
+   "v2-0052",
+   "v2-0075",
+   "v2-0065",
+   "v2-0045",
+   "v2-0032",
+   "v2-0134",
+   "v2-0116",
+   "v2-0120"
+  ],
+  "backend_2029#1": [
+   "v2-0124",
+   "v2-0048",
+   "v2-0052",
+   "v2-0075",
+   "v2-0081",
+   "v2-0065",
+   "v2-0045",
+   "v2-0116",
+   "v2-901"
+  ],
+  "backend_2029#2": [
+   "v2-0124",
+   "v2-904",
+   "v2-0052",
+   "v2-0075",
+   "v2-0065",
+   "v2-0045",
+   "v2-0032",
+   "v2-0134",
+   "v2-0116",
+   "v2-906"
+  ],
+  "frontend_2028#0": [
+   "v2-0090",
+   "v2-0142",
+   "v2-0043",
+   "v2-0063",
+   "v2-0100",
+   "v2-0070",
+   "v2-0036",
+   "v2-907"
+  ],
+  "frontend_2028#1": [
+   "v2-0090",
+   "v2-0142",
+   "v2-0043",
+   "v2-0063",
+   "v2-0087",
+   "v2-0036"
+  ],
+  "frontend_2028#2": [
+   "v2-0090",
+   "v2-0142",
+   "v2-0043",
+   "v2-0063",
+   "v2-0100",
+   "v2-0070",
+   "v2-0036"
+  ],
+  "mobile_2028#0": [
+   "v2-0098",
+   "v2-0071"
+  ],
+  "mobile_2028#1": [
+   "v2-0098",
+   "v2-0071"
+  ],
+  "mobile_2028#2": [
+   "v2-0098",
+   "v2-0071"
+  ],
+  "data_2029#0": [
+   "v2-0052",
+   "v2-0081",
+   "v2-0048",
+   "v2-0065",
+   "v2-0013",
+   "v2-0026",
+   "v2-0089",
+   "v2-0067",
+   "v2-0120",
+   "v2-0033"
+  ],
+  "data_2029#1": [
+   "v2-0052",
+   "v2-0081",
+   "v2-0048",
+   "v2-0065",
+   "v2-0026",
+   "v2-0089",
+   "v2-0067",
+   "v2-0120",
+   "v2-0033"
+  ],
+  "data_2029#2": [
+   "v2-0052",
+   "v2-0081",
+   "v2-0048",
+   "v2-0065",
+   "v2-0026",
+   "v2-0067",
+   "v2-0033"
+  ],
+  "general_2029#0": [
+   "v2-0029",
+   "v2-0128",
+   "v2-0136",
+   "v2-0110",
+   "v2-0043"
+  ],
+  "general_2029#1": [
+   "v2-0029",
+   "v2-0128",
+   "v2-0051",
+   "v2-0136",
+   "v2-0066",
+   "v2-0076",
+   "v2-903",
+   "v2-0110",
+   "v2-0143",
+   "v2-0043"
+  ],
+  "general_2029#2": [
+   "v2-0128",
+   "v2-0066",
+   "v2-0076",
+   "v2-0069",
+   "v2-0125",
+   "v2-0143"
+  ],
+  "ai_remote_only_2029#0": [
+   "v2-0051",
+   "v2-0076",
+   "v2-0068",
+   "v2-0037",
+   "v2-0143",
+   "v2-0125",
+   "v2-0122"
+  ],
+  "ai_remote_only_2029#1": [
+   "v2-0051",
+   "v2-0076",
+   "v2-0037",
+   "v2-0143",
+   "v2-0125",
+   "v2-0122"
+  ],
+  "ai_remote_only_2029#2": [
+   "v2-0051",
+   "v2-0076",
+   "v2-0068",
+   "v2-0037",
+   "v2-0143",
+   "v2-0122"
+  ],
+  "embedded_hw_2029#0": [],
+  "embedded_hw_2029#1": [],
+  "embedded_hw_2029#2": []
+ }
+}
