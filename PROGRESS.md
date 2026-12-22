@@ -72,6 +72,10 @@ cd backend
 - Make an admin: `python scripts/make_admin.py you@example.com`.
 - Live smoke (dev DB, real MiniLM): register -> profile -> generate (5 recommended, 5 verification, 9 excluded) -> explanation -> delete account; first request ~30 s because the model loads.
 
+## Feedback (2026-12-22)
+- Code: app/feedback/policy.py (pure rules), api/routes/feedback.py, migration ce4601f09fba; generate() now hides dismissed jobs and marks `saved`. Tests moved shared setup to tests/apiharness.py + conftest.py (fixtures are opt-in via `usefixtures`, NOT autouse, so they cannot disturb other tests). 319 tests pass.
+- Positive signals (save/interested) are recorded but do not influence ranking: no learning claim is made.
+
 ## Not done / known issues
 - 0 human-reviewed labels. Spec aims for 200; the blank sheet needs a person to fill it.
 - Open policy question F001b: jobs with no eligibility info at all (syn-0903) -> engine says ELIGIBLE; labels say verify.

@@ -46,3 +46,7 @@
 - D45 Cross-user access returns the same 404 as a missing id; login errors are identical for unknown email and wrong password; registration reveals duplicate emails (usability trade-off).
 - D46 Embeddings/LLM are optional services: failure degrades (keyword search, unknown semantic features, template explanations) and /ready reports it; only the database makes /ready return 503.
 - D47 Admin rights come only from `scripts/make_admin.py`, never from an HTTP call or registration data.
+- D48 A rejection is scoped to one job. Preference drift is limited by thresholds (3 jobs per family, 2 per location/technology, 30-day window), suggestions are soft `avoid` only and reuse the confirm endpoint, so permanent change always needs explicit user intent.
+- D49 `is_test_data` is derived from the account (users.is_demo) on the server, never from the request; admin analytics exclude it by default so seeded traffic cannot masquerade as real usage.
+- D50 Regression cases need per-report consent, carry no identifiers, and are marked 'TO BE LABELLED' - they are not evaluation data until a human labels them.
+- D51 Test fixtures that write to the shared test DB are opt-in (`usefixtures`) rather than autouse after a first attempt would have leaked jobs into unrelated test modules.

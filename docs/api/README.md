@@ -20,7 +20,7 @@ cd backend
 Every failure: `{"error": {"code", "message", "request_id", "details"?}}` - validation errors list field names and
 messages only (submitted values are never echoed). Bodies over 1 MB -> 413.
 
-## Endpoints (33)
+## Endpoints (40)
 | area | endpoints |
 |---|---|
 | system | `GET /health`, `/ready` (DB hard dependency; embeddings/LLM reported as degraded), `/version` |
@@ -30,6 +30,7 @@ messages only (submitted values are never echoed). Bodies over 1 MB -> 413.
 | jobs | `GET /jobs` (pagination, filters, whitelisted sort), `GET /jobs/search?method=keyword|semantic|hybrid`, `GET /jobs/{id}`, `GET /jobs/{id}/versions`, `POST /jobs/import` (admin) |
 | recommendations | `POST /recommendations/generate`, `GET /recommendations[?run_id]`, `GET /recommendations/{id}`, `.../explanation`, `.../evidence`, `POST /recommendations/compare`, `GET /recommendations/diagnostics` |
 | evaluations (read-only) | `GET /evaluations/experiments`, `/experiments/{id}`, `/compare?ids=1,2` |
+| feedback | `POST /feedback`, `GET /feedback`, `DELETE /feedback/{id}` (undo), `GET /feedback/suggestions`; admin: `GET /feedback/admin/summary`, `PATCH /feedback/admin/{id}/resolve`, `POST /feedback/admin/{id}/regression-case` |
 | account | `GET /account/export`, `DELETE /account` (password + `confirm: "DELETE"`) |
 
 ## Behaviour worth knowing
@@ -45,4 +46,18 @@ messages only (submitted values are never echoed). Bodies over 1 MB -> 413.
 
 ## Not implemented yet (spec endpoints)
 `POST /profiles/resume`, `POST /jobs/ingest` (URL fetching needs an SSRF-safe fetcher), `/conversations*`,
-`/feedback*`, `POST /evaluations/run`, `GET /evaluations/failures`, `POST /evaluations/annotations`.
+`POST /evaluations/run`, `GET /evaluations/failures`, `POST /evaluations/annotations`.
+
+## Feedback semantics
+* Actions: save, interested, dismiss, not_interested, already_applied, expired_job, duplicate_listing,
+  incorrect_recommendation, incorrect_eligibility, incorrect_explanation, wrong_location, wrong_technology,
+  wrong_experience_level, other. Each is classified (positive signal / item rejection / ranking, eligibility or
+  explanation failure / data quality) by `app/feedback/policy.py`.
+* Hiding actions remove **that job** from this user's later recommendations (`funnel.dismissed`); `scope: "temporary"`
+  makes the hide expire (default 14 days). `DELETE /feedback/{id}` restores it. Saving never hides a job.
+* A rejection never edits preferences. After >=3 distinct jobs of one role family (>=2 for a location or technology)
+  within 30 days the API *suggests* a soft `avoid` preference; it is applied only via `POST /profiles/preferences/confirm`.
+* Failure reports (eligibility, explanation, expired, duplicate) are triage items for admins. Demo accounts are marked
+  `is_test_data` server-side and excluded from admin analytics unless `include_test=true`.
+* A regression case can be exported only if the reporting user ticked `consent_share`; it carries the job text, coarse
+  candidate facts and the system decision, never user id/email.

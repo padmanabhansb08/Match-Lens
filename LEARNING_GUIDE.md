@@ -93,3 +93,10 @@ Files: `api/deps.py` (read `current_session` first), `api/routes/auth.py`, `api/
 - **Dependency overrides** (`app.dependency_overrides`) are how the tests swap the DB, settings and embedder without monkeypatching.
 - **Debug lesson**: FastAPI's handler for its own HTTPException missed routing 404/405 (Starlette's base class); the test for the error envelope caught it.
 - Exercises: (1) add `POST /auth/change-password` that revokes other sessions; (2) add an `idempotency-key` header to `generate`; (3) move the rate limiter to Postgres or Redis; (4) add `GET /recommendations/{id}/feedback` stubs only after designing the feedback scopes.
+
+## Milestone 12 — feedback
+Files: `feedback/policy.py` (the whole policy in ~100 lines), `api/routes/feedback.py`.
+- **Scope is a design decision**: every action maps to (classification, hides?, counts toward drift?). Change one row in `SPECS` and the API, analytics and tests follow.
+- **Drift guard**: thresholds + a time window + 'distinct jobs' counting (repeating one job three times is still one job).
+- **Invariants beat anecdotes**: the admin summary computes 'dismissed jobs that reappeared in a later run' with one SQL query; it must be 0.
+- Exercises: (1) make `already_applied` hide the job *and* its duplicates (follow duplicate_of_id); (2) add a `snooze` action with its own default expiry; (3) use `interested` as a small ranking boost and measure on the derived labels whether anything changes; (4) write a script that turns an exported regression case into a row of the evaluation set.
