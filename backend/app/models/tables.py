@@ -37,6 +37,17 @@ class User(Base):
     created_at: Mapped[datetime] = ts_col()
 
 
+class UserSession(Base):
+    """Server-side session. Only the SHA-256 of the bearer token is stored, never the token."""
+    __tablename__ = "user_sessions"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    token_hash: Mapped[str] = mapped_column(String(64), unique=True)
+    created_at: Mapped[datetime] = ts_col()
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    revoked_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
+
 class CandidateProfile(Base):
     __tablename__ = "candidate_profiles"
     id: Mapped[int] = mapped_column(primary_key=True)
@@ -48,6 +59,11 @@ class CandidateProfile(Base):
     available_months: Mapped[int | None] = mapped_column(Integer)
     work_authorization: Mapped[list[str]] = mapped_column(ARRAY(String(2)), default=list)
     summary: Mapped[str | None] = mapped_column(Text)
+    interest_text: Mapped[str | None] = mapped_column(Text)        # free-text goals (career-interest feature)
+    remote_only: Mapped[bool] = mapped_column(Boolean, default=False)
+    open_to_remote: Mapped[bool] = mapped_column(Boolean, default=True)
+    work_style: Mapped[str | None] = mapped_column(String(8))      # remote | hybrid | onsite | any
+    preferred_locations: Mapped[list[str]] = mapped_column(ARRAY(String(80)), default=list)
     embedding = mapped_column(Vector(EMBED_DIM), nullable=True)
     version: Mapped[int] = mapped_column(Integer, default=1)
     updated_at: Mapped[datetime] = ts_col(onupdate=utcnow)
