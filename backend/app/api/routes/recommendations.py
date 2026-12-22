@@ -8,6 +8,7 @@ from sqlalchemy.orm import Session
 
 from app.api.deps import Services, current_user, rate_limit, services, settings_dep
 from app.api.errors import ApiError
+from app.api.routes.feedback import dismissed_external_ids, saved_job_ids
 from app.api.routes.jobs import job_summary
 from app.api.routes.profiles import get_profile, ranking_profile, skills_of
 from app.api.schemas import CompareIn, GenerateIn
@@ -56,9 +57,10 @@ def _funnel(f: Any) -> dict[str, Any]:
     return d
 
 
-def _item(rec: Recommendation, job: Job, company: str | None, elig: EligibilityDecisionRow | None) -> dict[str, Any]:
+def _item(rec: Recommendation, job: Job, company: str | None, elig: EligibilityDecisionRow | None,
+          saved: bool = False) -> dict[str, Any]:
     f = rec.features or {}
-    return {"recommendation_id": rec.id, "queue": rec.queue, "rank": rec.rank, "score": rec.score,
+    return {"recommendation_id": rec.id, "saved": saved, "queue": rec.queue, "rank": rec.rank, "score": rec.score,
             "coverage": f.get("coverage"), "retrieval_rank": f.get("retrieval_rank"),
             "features": f.get("features"), "contributions": f.get("contributions"),
             "job": job_summary(job, company),
@@ -71,7 +73,8 @@ def _run_payload(db: Session, run: RecommendationRun) -> dict[str, Any]:
                       .order_by(Recommendation.queue.desc(), Recommendation.rank)).all()
     eligs = {e.job_id: e for e in db.scalars(select(EligibilityDecisionRow).where(
         EligibilityDecisionRow.run_id == run.id))}
-    items = [_item(r, j, c, eligs.get(j.id)) for r, j, c in rows]
+    saved = saved_job_ids(db, run.user_id)
+    items = [_item(r, j, c, eligs.get(j.id), j.id in saved) for r, j, c in rows]
     zm = run.zero_match_category
     return {"run_id": run.id, "created_at": run.created_at, "config": run.config, "funnel": run.funnel,
             "zero_match_category": zm, "latency_ms": run.latency_ms,
@@ -103,6 +106,7 @@ def generate(body: GenerateIn, user: User = Depends(current_user), db: Session =
     if prof is None:
         raise ApiError(409, "profile_required", "Create a profile first (POST /profiles).")
     rp = ranking_profile(db, prof)
+    rp.dismissed_job_ids = dismissed_external_ids(db, user.id, datetime.now(UTC))   # hidden, not re-ranked
     query = body.query or prof.interest_text or " ".join(skills_of(db, prof))
     if not query.strip():
         raise ApiError(422, "query_required", "Provide a query, or add interest text or skills to your profile.")
@@ -171,7 +175,7 @@ def detail(rec_id: int, user: User = Depends(current_user), db: Session = Depend
     company = db.get(Company, job.company_id).name
     elig = db.scalars(select(EligibilityDecisionRow).where(
         EligibilityDecisionRow.run_id == run.id, EligibilityDecisionRow.job_id == job.id)).first()
-    return {**_item(rec, job, company, elig), "run_id": run.id}
+    return {**_item(rec, job, company, elig, job.id in saved_job_ids(db, user.id)), "run_id": run.id}
 
 
 def _explanation(db: Session, user: User, rec_id: int, s: Settings, svc: Services):  # type: ignore[no-untyped-def]
