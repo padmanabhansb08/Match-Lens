@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "matchlens-backend"
 version = "0.1.0"
@@ -5,11 +9,16 @@ description = "MatchLens: explainable job/internship recommendation engine"
 requires-python = ">=3.12"
 dependencies = [
   "fastapi==0.168.3", "uvicorn[standard]==0.58.0", "pydantic==2.14.4",
-  "pydantic-settings", "sqlalchemy[asyncio]==2.1.10", "alembic==1.20.1",
-  "asyncpg==0.32.0", "httpx==0.29.0",
+  "pydantic-settings==2.16.4", "sqlalchemy[asyncio]==2.1.10", "alembic==1.20.1",
+  "asyncpg==0.32.0", "httpx==0.29.0", "psycopg2-binary==2.9.13", "pgvector==0.5.1", "numpy==2.5.5",
+  "argon2-cffi==25.1.0", "email-validator==2.4.0",
 ]
 [project.optional-dependencies]
+ml = ["sentence-transformers==6.3.0"]
 dev = ["pytest==9.2.0", "pytest-asyncio", "ruff==0.17.8", "mypy==2.5.0", "aiosqlite"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -19,6 +28,7 @@ pythonpath = ["."]
 line-length = 120
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
+ignore = ["B008"]   # FastAPI idiom: Depends() in defaults
 [tool.ruff.lint.per-file-ignores]
 "app/memory/extractor.py" = ["E501"]  # regex tables
 
