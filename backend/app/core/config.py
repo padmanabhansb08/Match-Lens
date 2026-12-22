@@ -20,6 +20,14 @@ class Settings(BaseSettings):
     llm_price_in_per_mtok: float | None = None     # optional: USD per million tokens, for cost estimates
     llm_price_out_per_mtok: float | None = None
     rrf_k: int = 60
+    sync_database_url: str = "postgresql+psycopg2://matchlens:matchlens@localhost:5432/matchlens"
+    job_source: str = "synthetic-dev-v2"            # which job source the API searches/recommends from
+    session_cookie_name: str = "ml_session"
+    session_ttl_hours: int = 24 * 7
+    cookie_secure: bool = False                     # MUST be True behind https in production
+    max_body_bytes: int = 1_000_000
+    max_import_records: int = 500
+    embeddings_enabled: bool = True                 # False -> keyword-only (degraded) retrieval
 
 
 @lru_cache
