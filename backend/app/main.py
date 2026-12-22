@@ -12,7 +12,7 @@ from sqlalchemy.orm import Session
 
 from app.api import errors
 from app.api.deps import Services, services, settings_dep
-from app.api.routes import account, auth, evaluations, jobs, preferences, profiles, recommendations
+from app.api.routes import account, auth, evaluations, feedback, jobs, preferences, profiles, recommendations
 from app.core.config import Settings, get_settings
 from app.core.db import get_db
 
@@ -94,6 +94,6 @@ def ready(db: Session = Depends(get_db), s: Settings = Depends(settings_dep), sv
 api = APIRouter(prefix="/api/v1")
 api.include_router(system)
 for r in (auth.router, profiles.router, preferences.router, jobs.router, recommendations.router,
-          evaluations.router, account.router):
+          evaluations.router, feedback.router, account.router):
     api.include_router(r)
 app.include_router(api)

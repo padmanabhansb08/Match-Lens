@@ -128,3 +128,28 @@ class ImportIn(Strict):
     kind: Literal["json", "csv", "manual", "synthetic"] = "json"
     synthetic: bool = False
     records: list[dict[str, Any]] = Field(min_length=1)
+
+
+# ---------------- feedback ----------------
+FeedbackAction = Literal["save", "dismiss", "interested", "not_interested", "incorrect_recommendation",
+                         "incorrect_eligibility", "incorrect_explanation", "already_applied", "expired_job",
+                         "duplicate_listing", "wrong_location", "wrong_technology", "wrong_experience_level", "other"]
+
+
+class FeedbackReason(Strict):
+    value: str = Field(min_length=1, max_length=80)
+
+
+class FeedbackIn(Strict):
+    recommendation_id: int | None = None
+    job_id: int | None = None
+    action: FeedbackAction
+    comment: str | None = Field(default=None, max_length=500)
+    scope: Literal["item", "temporary"] = "item"       # permanent changes only via a confirmed preference
+    temporary_days: int | None = Field(default=None, ge=1, le=90)
+    reason: FeedbackReason | None = None
+    consent_share: bool = False
+
+
+class ResolveIn(Strict):
+    note: str = Field(min_length=1, max_length=500)
