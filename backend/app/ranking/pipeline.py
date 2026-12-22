@@ -55,6 +55,7 @@ class Result:
     excluded_by_preferences: list[tuple[str, MM.Verdict]] = field(default_factory=list)
     funnel: Funnel = field(default_factory=Funnel)
     zero_match: ZeroMatch = ZeroMatch.NOT_ZERO
+    degraded: list[str] = field(default_factory=list)       # e.g. ["semantic_unavailable"]
     latency_ms: float = 0.0
     config: RankingConfig = field(default_factory=RankingConfig)
 
@@ -89,12 +90,14 @@ def job_attrs(job: Job, skills: tuple[set[str], set[str]] | None) -> MM.JobAttrs
                        families=classify_families(job.title, job.cleaned_description, names), skills=names)
 
 
-def recommend(s: Session, emb: CachedEmbedder, profile: RankingProfile, query: str, source: str,
+def recommend(s: Session, emb: CachedEmbedder | None, profile: RankingProfile, query: str, source: str,
               config: RankingConfig | None = None, now: datetime | None = None,
               memory: list[MM.Pref] | None = None) -> Result:
     cfg, now = config or RankingConfig(), now or datetime.now(UTC)
     t0 = time.perf_counter()
     res = Result(config=cfg)
+    if emb is None:
+        res.degraded.append("semantic_unavailable")      # keyword-only retrieval; semantic features unknown
     f = res.funnel
     (f.corpus_total, f.corpus_active, f.corpus_expired, f.corpus_duplicates,
      f.newest_job_age_days) = _corpus_counts(s, source, now)
@@ -106,7 +109,8 @@ def recommend(s: Session, emb: CachedEmbedder, profile: RankingProfile, query: s
     jobs: dict[str, Job] = {}
     try:
         while True:
-            ranked = search.hybrid_search(s, emb, query, source, k=depth, rrf_k=cfg.rrf_k, depth=depth)
+            ranked = (search.fts_search(s, query, source, depth) if emb is None else
+                      search.hybrid_search(s, emb, query, source, k=depth, rrf_k=cfg.rrf_k, depth=depth))
             need = [e for e in ranked if e not in jobs]
             if need:
                 for j in s.scalars(select(Job).join(JobSource).where(
@@ -211,8 +215,8 @@ def recommend(s: Session, emb: CachedEmbedder, profile: RankingProfile, query: s
     return res
 
 
-def _embed_opt(emb: CachedEmbedder, text: str | None) -> np.ndarray | None:
-    return emb.embed_one(text) if text else None
+def _embed_opt(emb: CachedEmbedder | None, text: str | None) -> np.ndarray | None:
+    return emb.embed_one(text) if (text and emb is not None) else None
 
 
 def _required_skills(s: Session, job_pks: list[int]) -> dict[int, set[str]]:
@@ -232,7 +236,9 @@ def _job_skill_sets(s: Session, job_pks: list[int]) -> dict[int, tuple[set[str],
     return out
 
 
-def _job_vectors(s: Session, emb: CachedEmbedder, job_pks: list[int]) -> dict[int, np.ndarray]:
+def _job_vectors(s: Session, emb: CachedEmbedder | None, job_pks: list[int]) -> dict[int, np.ndarray]:
+    if emb is None:
+        return {}
     rows = s.execute(select(JobEmbedding.job_id, JobEmbedding.embedding).where(
         JobEmbedding.job_id.in_(job_pks), JobEmbedding.model_name == emb.model_name,
         JobEmbedding.model_version == emb.model_version, JobEmbedding.section == SECTION)).all()
