@@ -323,11 +323,19 @@ class Feedback(Base):
     user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
     job_id: Mapped[int | None] = mapped_column(ForeignKey("jobs.id", ondelete="SET NULL"))
     action: Mapped[str] = mapped_column(String(32))
-    scope: Mapped[str] = mapped_column(String(16), default="item")  # item|temporary|permanent
+    scope: Mapped[str] = mapped_column(String(16), default="item")  # item|temporary; permanent = a confirmed preference
     comment: Mapped[str | None] = mapped_column(Text)
-    is_test_data: Mapped[bool] = mapped_column(Boolean, default=False)
+    is_test_data: Mapped[bool] = mapped_column(Boolean, default=False)   # set server-side from users.is_demo
     undone_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     created_at: Mapped[datetime] = ts_col()
+    recommendation_id: Mapped[int | None] = mapped_column(
+        ForeignKey("recommendations.id", ondelete="SET NULL"))
+    classification: Mapped[str] = mapped_column(String(24), default="other")   # see app/feedback/policy.py
+    detail: Mapped[dict] = mapped_column(JSONB, default=dict)      # derived at write time: families, city, reason
+    expires_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))   # temporary dismissals
+    consent_share: Mapped[bool] = mapped_column(Boolean, default=False)  # user agrees to an anonymised test case
+    resolved_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    resolution_note: Mapped[str | None] = mapped_column(Text)
 
 
 class SavedJob(Base):
