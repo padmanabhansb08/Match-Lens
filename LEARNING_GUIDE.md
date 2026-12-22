@@ -84,3 +84,12 @@ Files: `llm/base.py` (ResilientProvider), `llm/adapters.py`, `memory/llm_extract
 - **LLM as proposer**: closed vocabularies + 'is this actually in the user's sentence?' grounding + human confirmation for anything hard. This is the answer to 'what stops the model from changing my data?'.
 - **Honesty about testing**: mocks prove our handling of the documented shapes, not that the vendor matches them.
 - Exercises: (1) add a `max_total_tokens` budget to ResilientProvider that refuses calls once exceeded; (2) add a fourth provider; (3) make the explanation prompt ask for JSON-schema output and validate with pydantic before the evidence validator; (4) run `run_llm_eval.py` against a local Ollama model and record the result in BENCHMARKS.md.
+
+## Milestone 11 — API and auth
+Files: `api/deps.py` (read `current_session` first), `api/routes/auth.py`, `api/routes/recommendations.py`, `main.py`.
+- **Auth flow**: random token -> store only its hash -> cookie (HttpOnly) -> each request hashes the cookie and looks up a live, unrevoked, unexpired row.
+- **Why CSRF header + SameSite**: browsers will not add a custom header on a cross-site form post; Bearer tokens are not sent automatically so need no header.
+- **Isolation**: every query is scoped by `user.id`; `_own_rec` returns the same 404 for 'not yours' and 'does not exist' so ids cannot be probed.
+- **Dependency overrides** (`app.dependency_overrides`) are how the tests swap the DB, settings and embedder without monkeypatching.
+- **Debug lesson**: FastAPI's handler for its own HTTPException missed routing 404/405 (Starlette's base class); the test for the error envelope caught it.
+- Exercises: (1) add `POST /auth/change-password` that revokes other sessions; (2) add an `idempotency-key` header to `generate`; (3) move the rate limiter to Postgres or Redis; (4) add `GET /recommendations/{id}/feedback` stubs only after designing the feedback scopes.

@@ -23,6 +23,7 @@ Statuses: NOT STARTED | IN PROGRESS | IMPLEMENTED | VERIFIED | BLOCKED
 | LLM adapters + agent tools | NOT STARTED | |
 | Evaluation lab + dashboard | NOT STARTED | |
 | Feedback system | NOT STARTED | |
+| FastAPI + auth: 33 operations, sessions, argon2id, CSRF header, rate limits, structured errors, per-user isolation, degraded modes, export/delete account | VERIFIED | 60 HTTP tests on the test DB + one live smoke run against the dev DB with the real embedder. NOT done: feedback, conversations, resume upload, URL ingestion, evaluation run/annotation endpoints, email verification, password reset, distributed rate limiting |
 | Frontend (Next.js) | NOT STARTED | node 26 / npm available |
 | Docker Compose (db only) | IMPLEMENTED | `docker compose up -d db` works locally; no backend/frontend images yet |
 | GitHub Actions backend workflow | IMPLEMENTED, UNVERIFIED | .github/workflows/backend.yml has never run; do not treat CI as passing until a run is green |

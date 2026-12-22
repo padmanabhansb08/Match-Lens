@@ -41,3 +41,8 @@
 - D40 LLM output is a proposal: closed vocabularies, grounding in the user's words, unknown fields forbidden; hard/destructive intents (require, exclude, remove, exception) wait for explicit confirmation. Rules run first; the LLM is asked only about clauses the rules refuse.
 - D41 API keys are SecretStr, sent in headers (Gemini: x-goog-api-key), never in URLs, logs, reprs or error text. Base URLs must be https (loopback excepted), without credentials, not link-local.
 - D42 With no provider configured (default) behaviour is exactly the deterministic path; absence of a provider is not an error.
+- D43 Server-side opaque sessions (SHA-256 stored) over JWTs: revocable, no key-rotation story needed. Cookie HttpOnly+SameSite=Lax plus an X-Requested-With check for state-changing cookie requests; Bearer supported for API clients.
+- D44 Sync SQLAlchemy sessions with explicit commits in routes (a request that fails halfway persists nothing); no commit-in-dependency magic.
+- D45 Cross-user access returns the same 404 as a missing id; login errors are identical for unknown email and wrong password; registration reveals duplicate emails (usability trade-off).
+- D46 Embeddings/LLM are optional services: failure degrades (keyword search, unknown semantic features, template explanations) and /ready reports it; only the database makes /ready return 503.
+- D47 Admin rights come only from `scripts/make_admin.py`, never from an HTTP call or registration data.

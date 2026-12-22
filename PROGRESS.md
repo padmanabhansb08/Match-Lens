@@ -66,6 +66,12 @@ cd backend
 - LLM-proposed require/exclude/remove/exception intents are never applied automatically: `StatementResult.pending_confirmation` + `MemoryStore.confirm_pending`.
 - Docker Desktop needed restarting again after the session restarted.
 
+## API + auth (2026-12-22)
+- Code: backend/app/api/{deps,errors,schemas}.py, api/routes/*, core/{db,security,ratelimit}.py, main.py; migration 10a99a5febe9 (user_sessions + profile preference columns). Docs: docs/api/README.md. 294 tests pass.
+- Run: `cd backend; .venv\Scripts\python -m uvicorn app.main:app --reload` then http://127.0.0.1:8000/api/docs (Docker db must be up; embeddings must be indexed: scripts/index_embeddings.py).
+- Make an admin: `python scripts/make_admin.py you@example.com`.
+- Live smoke (dev DB, real MiniLM): register -> profile -> generate (5 recommended, 5 verification, 9 excluded) -> explanation -> delete account; first request ~30 s because the model loads.
+
 ## Not done / known issues
 - 0 human-reviewed labels. Spec aims for 200; the blank sheet needs a person to fill it.
 - Open policy question F001b: jobs with no eligibility info at all (syn-0903) -> engine says ELIGIBLE; labels say verify.
